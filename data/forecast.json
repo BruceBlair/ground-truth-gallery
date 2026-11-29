@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:30:23Z",
+  "updated": "2026-11-29T16:30:03Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -9,16 +9,16 @@
     {
       "number": 1,
       "name": "Today",
-      "start": "2026-11-29T08:00:00-06:00",
+      "start": "2026-11-29T09:00:00-06:00",
       "end": "2026-11-29T18:00:00-06:00",
       "is_daytime": true,
       "temp_f": 62,
-      "wind_speed": "10 to 20 mph",
+      "wind_speed": "10 to 25 mph",
       "wind_dir": "NNW",
       "precip_pct": 0,
-      "short": "Partly Sunny",
-      "detail": "Partly sunny, with a high near 62. North northwest wind 10 to 20 mph, with gusts as high as 40 mph.",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
+      "short": "Mostly Sunny",
+      "detail": "Mostly sunny, with a high near 62. North northwest wind 10 to 25 mph, with gusts as high as 55 mph.",
+      "icon": "https://api.weather.gov/icons/land/day/wind_sct?size=medium"
     },
     {
       "number": 2,
@@ -114,9 +114,9 @@
       "wind_speed": "10 to 15 mph",
       "wind_dir": "SSE",
       "precip_pct": 48,
-      "short": "Chance Showers And Thunderstorms",
-      "detail": "A slight chance of rain showers before midnight, then a chance of showers and thunderstorms. Mostly cloudy, with a low around 63. South southeast wind 10 to 15 mph, with gusts as high as 40 mph. Chance of precipitation is 50%.",
-      "icon": "https://api.weather.gov/icons/land/night/rain_showers,20/tsra_sct,50?size=medium"
+      "short": "Mostly Cloudy then Chance Showers And Thunderstorms",
+      "detail": "A chance of showers and thunderstorms after midnight. Mostly cloudy, with a low around 63. South southeast wind 10 to 15 mph, with gusts as high as 40 mph. Chance of precipitation is 50%.",
+      "icon": "https://api.weather.gov/icons/land/night/bkn,20/tsra_sct,50?size=medium"
     },
     {
       "number": 9,
