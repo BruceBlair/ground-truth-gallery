@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:00:01Z",
+  "updated": "2026-11-29T15:30:23Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -12,12 +12,12 @@
       "start": "2026-11-29T08:00:00-06:00",
       "end": "2026-11-29T18:00:00-06:00",
       "is_daytime": true,
-      "temp_f": 61,
+      "temp_f": 62,
       "wind_speed": "10 to 20 mph",
       "wind_dir": "NNW",
       "precip_pct": 0,
       "short": "Partly Sunny",
-      "detail": "Partly sunny, with a high near 61. North northwest wind 10 to 20 mph, with gusts as high as 40 mph.",
+      "detail": "Partly sunny, with a high near 62. North northwest wind 10 to 20 mph, with gusts as high as 40 mph.",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
     },
     {
