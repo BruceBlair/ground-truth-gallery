@@ -106,8 +106,13 @@ function panoViewer(v) {
   const canvas = document.createElement("canvas");
   const vid = document.createElement("video");
   vid.className = "pano-source";
-  vid.src = `/data/${v.video}`;
-  vid.muted = true; vid.loop = true; vid.playsInline = true; vid.preload = "auto";
+  // HD copy (v.video_hd): the strip is cut into v.tiles pieces stacked top to bottom, since
+  // H.264 decoders top out near 4096 px wide; draw() lays them back side by side. It's ~8 MB,
+  // so it only starts loading when the viewer first scrolls into view.
+  const hd = v.video_hd && v.tiles > 1;
+  const tiles = hd ? v.tiles : 1;
+  vid.src = `/data/${hd ? v.video_hd : v.video}`;
+  vid.muted = true; vid.loop = true; vid.playsInline = true; vid.preload = hd ? "none" : "auto";
   vid.setAttribute("muted", ""); vid.setAttribute("playsinline", "");
   const poster = new Image();
   if (v.poster) poster.src = `/data/${v.poster}`;
@@ -126,8 +131,8 @@ function panoViewer(v) {
   let dragging = false, moved = 0, lastX = 0, lastT = 0, visible = false;
 
   function source() {
-    if (vid.readyState >= 2 && vid.videoWidth) return [vid, vid.videoWidth, vid.videoHeight];
-    if (poster.complete && poster.naturalWidth) return [poster, poster.naturalWidth, poster.naturalHeight];
+    if (vid.readyState >= 2 && vid.videoWidth) return [vid, vid.videoWidth, vid.videoHeight, tiles];
+    if (poster.complete && poster.naturalWidth) return [poster, poster.naturalWidth, poster.naturalHeight, 1];
     return null;
   }
 
@@ -141,10 +146,18 @@ function panoViewer(v) {
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.fillStyle = "#000"; ctx.fillRect(0, 0, cw, ch);
     if (!src) return;
-    const [img, sw, sh] = src;
-    const w = sw * (ch / sh);              // width of one full turn at this zoom
+    const [img, sw, sh, n] = src;
+    const th = sh / n;                     // height of one tile (the whole frame unless HD)
+    const tw = sw * (ch / th);             // on-screen width of one tile
+    const w = tw * n;                      // width of one full turn at this zoom
     const start = -(((offset % w) + w) % w);
-    for (let x = start; x < cw; x += w) ctx.drawImage(img, Math.floor(x), 0, Math.ceil(w) + 1, ch);  // +1 px hides the seam line
+    for (let x = start; x < cw; x += w) {
+      for (let k = 0; k < n; k++) {
+        const tx = x + k * tw;
+        if (tx > cw || tx + tw < 0) continue;
+        ctx.drawImage(img, 0, k * th, sw, th, Math.floor(tx), 0, Math.ceil(tw) + 1, ch);  // +1 px hides the seam line
+      }
+    }
     const frac = img === vid && vid.duration ? vid.currentTime / vid.duration : 0;
     const wind = v.weather ? weatherAt(v.weather, frac) : null;
     if (compass) for (let x = start; x < cw; x += w) drawCompass(ctx, x, w, wind);
