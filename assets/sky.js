@@ -97,6 +97,10 @@ function drawReadout(ctx, top, wind, facing) {
   lines.forEach((l, k) => ctx.fillText(l, 2 * r + 36, y0 + k * 17));
 }
 
+// Drawn as SVG: the ⛶ character is missing from many phone and Linux fonts.
+const ICON_FULL = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>';
+const ICON_EXIT = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg>';
+
 // 360° panorama player: the strip is drawn on a canvas at a zoomed height and tiled so the
 // right edge meets the left. Drag or swipe to spin it in either direction forever; it drifts
 // slowly on its own until touched. Tap (without dragging) plays or pauses.
@@ -107,7 +111,7 @@ function panoViewer(v) {
   const vid = document.createElement("video");
   vid.className = "pano-source";
   // HD copy (v.video_hd): the strip is cut into v.tiles pieces stacked top to bottom, since
-  // H.264 decoders top out near 4096 px wide; draw() lays them back side by side. It's ~8 MB,
+  // H.264 decoders top out near 4096 px wide; draw() lays them back side by side. It's ~5-10 MB,
   // so it only starts loading when the viewer first scrolls into view.
   const hd = v.video_hd && v.tiles > 1;
   const tiles = hd ? v.tiles : 1;
@@ -121,7 +125,10 @@ function panoViewer(v) {
   const btn = document.createElement("button");
   btn.className = "pano-play"; btn.type = "button"; btn.setAttribute("aria-label", "Play");
   btn.textContent = "▶";
-  wrap.append(canvas, vid, hint, btn);
+  const full = document.createElement("button");
+  full.className = "pano-full"; full.type = "button"; full.setAttribute("aria-label", "Full screen");
+  full.innerHTML = ICON_FULL;
+  wrap.append(canvas, vid, hint, btn, full);
 
   const ctx = canvas.getContext("2d");
   const compass = v.cam === 2;   // only cam 2's panoramas are verified north-aligned against the sun
@@ -208,6 +215,44 @@ function panoViewer(v) {
     e.preventDefault(); offset += d; drift = 0; hint.hidden = true;
   }, { passive: false });
   btn.addEventListener("click", () => setPlaying(true));
+
+  // Full screen: the real Fullscreen API where the browser allows it on a div (desktop, Android,
+  // iPad); iPhone Safari only allows it on <video>, so there the player fills the window instead.
+  // draw() sizes from the box, so the strip simply zooms to the new height.
+  const enter = wrap.requestFullscreen || wrap.webkitRequestFullscreen;
+  const fsEl = () => document.fullscreenElement || document.webkitFullscreenElement;
+  const isFull = () => fsEl() === wrap || wrap.classList.contains("pano-max");
+  function setMax(on) {
+    wrap.classList.toggle("pano-max", on);
+    document.documentElement.classList.toggle("pano-max-open", on);   // stops the page scrolling behind it
+    syncFull();
+  }
+  function syncFull() {
+    const on = isFull();
+    full.innerHTML = on ? ICON_EXIT : ICON_FULL;
+    full.setAttribute("aria-label", on ? "Exit full screen" : "Full screen");
+    draw();
+  }
+  full.addEventListener("click", () => {
+    if (isFull()) {
+      if (fsEl() === wrap) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+      else setMax(false);
+      return;
+    }
+    if (enter) {
+      Promise.resolve(enter.call(wrap)).then(() => {
+        // Phones: turn sideways where allowed (Android); a pano wants landscape.
+        if (matchMedia("(pointer: coarse)").matches && screen.orientation && screen.orientation.lock)
+          screen.orientation.lock("landscape").catch(() => {});
+      }).catch(() => setMax(true));
+    } else setMax(true);
+  });
+  document.addEventListener("fullscreenchange", syncFull);
+  document.addEventListener("webkitfullscreenchange", syncFull);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && wrap.classList.contains("pano-max")) setMax(false);
+  });
+  window.addEventListener("resize", () => { if (isFull()) draw(); });
   poster.addEventListener("load", draw);
   vid.addEventListener("loadeddata", draw);
 

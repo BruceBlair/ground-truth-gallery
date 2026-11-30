@@ -690,6 +690,16 @@ footer.site-footer a {
 .pano-viewer .pano-play { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
   width: 56px; height: 56px; border-radius: 50%; border: 0; background: rgba(0,0,0,.6); color: #fff; font-size: 1.4rem; cursor: pointer; }
 .pano-viewer .pano-play[hidden], .pano-viewer .pano-hint[hidden] { display: none; }
+.pano-viewer .pano-full { position: absolute; top: 8px; right: 8px; width: 38px; height: 38px; border-radius: 8px;
+  border: 0; background: rgba(0,0,0,.55); color: #fff; cursor: pointer;
+  display: flex; align-items: center; justify-content: center; padding: 0; }
+.pano-viewer .pano-full:hover { background: rgba(0,0,0,.8); }
+.pano-viewer:fullscreen { width: 100%; height: 100%; }
+.pano-viewer:-webkit-full-screen { width: 100%; height: 100%; }
+/* Fallback where a div can't go full screen (iPhone): fill the window instead. */
+.pano-viewer.pano-max { position: fixed; inset: 0; z-index: 9999; height: 100vh; height: 100dvh; }
+.pano-viewer.pano-max .pano-full { top: calc(8px + env(safe-area-inset-top)); right: calc(8px + env(safe-area-inset-right)); }
+html.pano-max-open, html.pano-max-open body { overflow: hidden; }
 .sky-card .sky-meta { padding: 10px 14px; display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
 .sky-card .sky-title { font-weight: 700; }
 .sky-card .sky-sub { font-size: 0.8rem; color: #6b6258; }
