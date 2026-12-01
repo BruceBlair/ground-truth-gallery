@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T16:30:28Z",
+  "updated": "2026-12-01T17:30:07Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -9,15 +9,15 @@
     {
       "number": 1,
       "name": "Today",
-      "start": "2026-12-01T10:00:00-06:00",
+      "start": "2026-12-01T11:00:00-06:00",
       "end": "2026-12-01T18:00:00-06:00",
       "is_daytime": true,
-      "temp_f": 73,
+      "temp_f": 76,
       "wind_speed": "5 to 15 mph",
-      "wind_dir": "SSW",
+      "wind_dir": "S",
       "precip_pct": 0,
       "short": "Sunny",
-      "detail": "Sunny. High near 73, with temperatures falling to around 69 in the afternoon. South southwest wind 5 to 15 mph, with gusts as high as 30 mph.",
+      "detail": "Sunny. High near 76, with temperatures falling to around 69 in the afternoon. South wind 5 to 15 mph, with gusts as high as 30 mph.",
       "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
     },
     {
