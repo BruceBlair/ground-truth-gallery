@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T02:30:28Z",
+  "updated": "2026-12-02T03:30:13Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -13,11 +13,11 @@
       "end": "2026-12-02T06:00:00-06:00",
       "is_daytime": false,
       "temp_f": 54,
-      "wind_speed": "5 mph",
+      "wind_speed": "0 to 5 mph",
       "wind_dir": "S",
       "precip_pct": 0,
       "short": "Mostly Cloudy",
-      "detail": "Mostly cloudy, with a low around 54. South wind around 5 mph, with gusts as high as 20 mph.",
+      "detail": "Mostly cloudy, with a low around 54. South wind 0 to 5 mph, with gusts as high as 20 mph.",
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
     },
     {
