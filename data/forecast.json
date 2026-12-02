@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T20:30:27Z",
+  "updated": "2026-12-02T21:30:18Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -17,7 +17,7 @@
       "wind_dir": "SSE",
       "precip_pct": 0,
       "short": "Mostly Sunny",
-      "detail": "Mostly sunny. High near 77, with temperatures falling to around 73 in the afternoon. South southeast wind around 15 mph, with gusts as high as 30 mph.",
+      "detail": "Mostly sunny, with a high near 77. South southeast wind around 15 mph, with gusts as high as 25 mph.",
       "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
     },
     {
