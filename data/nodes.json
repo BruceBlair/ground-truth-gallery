@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T16:55:06Z",
+  "updated": "2026-12-03T17:55:03Z",
   "nodes": [
     {
       "id": "HITHC-RIDGE-N",
@@ -9,7 +9,7 @@
       "elevation_ft": 1077,
       "has_camera": true,
       "camera_snapshot_url": "snapshots/HITHC-RIDGE-N-latest.jpg",
-      "status": "stale",
+      "status": "offline",
       "current": {
         "timestamp": "2026-12-03T15:56:44Z",
         "temp_f": 71.42,
@@ -31,7 +31,7 @@
       "lon": -98.053447,
       "elevation_ft": 1000,
       "has_camera": false,
-      "status": "stale",
+      "status": "offline",
       "current": {
         "timestamp": "2026-12-03T16:00:44Z",
         "temp_f": null,
