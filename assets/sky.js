@@ -22,16 +22,27 @@ const POINTS = ["N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE", "S", "SSW", "S
 const pointName = (deg) => POINTS[Math.round((((deg % 360) + 360) % 360) / 22.5) % 16];
 
 // Hilltop weather at a fraction of the way through the video (v.weather: t0, step_s, arrays).
+// The station logs a value only when it changes, so a steady reading leaves gaps: speed and
+// temperature are filled from the nearest sample. `live` is false when neither wind field reported
+// anything within STATION_GAP samples (~30 min) of this moment: the station or its link was down.
+const STATION_GAP = 15;
 function weatherAt(wx, frac) {
   const n = wx.temp_f.length;
   const i = Math.min(n - 1, Math.max(0, Math.round(frac * (n - 1))));
-  const near = (arr) => { for (let k = 0; k < n; k++) for (const j of [i - k, i + k]) if (arr[j] != null) return arr[j]; return null; };
-  return { time: new Date(Date.parse(wx.t0) + i * wx.step_s * 1000),
-           temp: near(wx.temp_f), from: near(wx.wind_from_deg), mph: near(wx.wind_mph) };
+  const near = (arr, max = n) => {
+    for (let k = 0; k <= max; k++) for (const j of [i - k, i + k]) if (j >= 0 && j < n && arr[j] != null) return arr[j];
+    return null;
+  };
+  const live = near(wx.wind_from_deg, STATION_GAP) != null || near(wx.wind_mph, STATION_GAP) != null;
+  return { time: new Date(Date.parse(wx.t0) + i * wx.step_s * 1000), live,
+           temp: live ? near(wx.temp_f) : null, from: live ? near(wx.wind_from_deg) : null, mph: live ? near(wx.wind_mph) : null };
 }
 
+const windy = (wind) => wind && wind.from != null && wind.mph != null && wind.mph >= 1;
+
 // Compass band along the top of one turn of the strip: panoramas are north at the left edge,
-// so bearing b sits at b/360 of the width. Drawn per tile so it scrolls with the picture.
+// so bearing b sits at b/360 of the width. Drawn per tile so it scrolls with the picture. A blue
+// marker hangs under the bearing the measured wind is blowing from, labelled with its speed.
 function drawCompass(ctx, x, w, wind) {
   ctx.fillStyle = "rgba(0,0,0,0.45)"; ctx.fillRect(x, 0, w, 22);
   ctx.strokeStyle = "rgba(255,255,255,0.8)"; ctx.fillStyle = "#fff"; ctx.lineWidth = 1;
@@ -42,59 +53,98 @@ function drawCompass(ctx, x, w, wind) {
     ctx.beginPath(); ctx.moveTo(bx, 22); ctx.lineTo(bx, major ? 14 : 18); ctx.stroke();
     if (major) {
       ctx.font = b % 90 === 0 ? "bold 12px system-ui, sans-serif" : "11px system-ui, sans-serif";
+      ctx.fillStyle = b === 0 ? "#ff8a7a" : "#fff";
       ctx.fillText(POINTS[b / 22.5], bx, 7);
     }
   }
-  if (wind && wind.from != null && wind.mph >= 1) {   // where the wind is coming from
+  if (windy(wind)) {
     const wx = x + (wind.from / 360) * w;
     ctx.fillStyle = "#7fd4ff";
     ctx.beginPath(); ctx.moveTo(wx - 6, 23); ctx.lineTo(wx + 6, 23); ctx.lineTo(wx, 33); ctx.closePath(); ctx.fill();
+    ctx.font = "bold 11px system-ui, sans-serif"; ctx.textAlign = "left";
+    ctx.fillText(`wind ${Math.round(wind.mph)} mph`, wx + 9, 29);
   }
 }
 
-// Readout box (top left, under the compass band): time, temperature, and a north-up dial: N stays
-// at the top, the wind arrow points the way the air moves, and a wedge shows the way the viewer is
-// facing, turning around the dial as the view spins.
+// Fixed "you are looking here" marker in the middle of the band, with the heading spelled out.
+function drawHeading(ctx, cw, facing) {
+  const mx = Math.round(cw / 2) + 0.5;
+  const label = `facing ${pointName(facing)} ${Math.round(facing) % 360}°`;
+  ctx.font = "bold 11px system-ui, sans-serif";
+  const lw = ctx.measureText(label).width + 12;
+  ctx.strokeStyle = "#ffd54a"; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.moveTo(mx, 0); ctx.lineTo(mx, 22); ctx.stroke();
+  ctx.fillStyle = "#ffd54a";
+  ctx.beginPath(); ctx.moveTo(mx - 6, 22); ctx.lineTo(mx + 6, 22); ctx.lineTo(mx, 29); ctx.closePath(); ctx.fill();
+  ctx.fillStyle = "rgba(0,0,0,0.7)";
+  ctx.beginPath(); ctx.roundRect(mx - lw / 2, 30, lw, 16, 4); ctx.fill();
+  ctx.fillStyle = "#ffd54a"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+  ctx.fillText(label, mx, 38.5);
+}
+
+// Readout box (top left, under the compass band): time, temperature, wind, and a heading-up dial.
+// When the view direction is known (facing), the wedge stays pointing up (straight ahead) and the
+// dial turns under it, so N points to where north really is relative to the view; the wind arrow
+// turns with it and shows the way the air is moving, longer and thicker the harder it blows.
+// Without a known facing the dial is plain north-up with no wedge.
 function drawReadout(ctx, top, wind, facing) {
   const r = 17;
   const lines = [];
   if (wind.time) lines.push(wind.time.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: "America/Chicago" }));
   if (wind.temp != null) lines.push(`${Math.round(wind.temp)}°F`);
   lines.push(wind.mph == null ? "wind —" : wind.mph < 1 ? "wind calm"
+    : wind.from == null ? `wind ${Math.round(wind.mph)} mph`
     : `wind ${Math.round(wind.mph)} mph from ${pointName(wind.from)}`);
   ctx.font = "13px system-ui, sans-serif";
   const tw = Math.max(...lines.map((l) => ctx.measureText(l).width));
-  const bw = 2 * r + 46 + tw, bh = Math.max(2 * r + 12, lines.length * 17 + 10);
-  const cx = 18 + r, cy = top + bh / 2;
+  const bw = 2 * r + 46 + tw, bh = Math.max(2 * r + 22, lines.length * 17 + 10);
+  const cx = 20 + r, cy = top + bh / 2;
   ctx.fillStyle = "rgba(0,0,0,0.55)";
   ctx.beginPath(); ctx.roundRect(6, top, bw, bh, 8); ctx.fill();
-  ctx.strokeStyle = "rgba(255,255,255,0.7)"; ctx.lineWidth = 1;
-  ctx.beginPath(); ctx.arc(cx, cy, r, 0, 2 * Math.PI); ctx.stroke();
-  const ang = (deg) => ((deg - 90) * Math.PI) / 180;           // compass bearing -> canvas angle, north up
-  if (facing != null) {                                         // the view direction, turning with the image
-    ctx.fillStyle = "rgba(255,255,255,0.4)";
+  const rot = facing == null ? 0 : facing;
+  const ang = (deg) => ((deg - rot - 90) * Math.PI) / 180;     // compass bearing -> canvas angle, view-up
+  const at = (deg, d) => [cx + Math.cos(ang(deg)) * d, cy + Math.sin(ang(deg)) * d];
+  if (facing != null) {                                         // straight ahead: always up
+    ctx.fillStyle = "rgba(255,213,74,0.45)";
     ctx.beginPath(); ctx.moveTo(cx, cy); ctx.arc(cx, cy, r - 1, ang(facing - 25), ang(facing + 25)); ctx.closePath(); ctx.fill();
   }
-  ctx.fillStyle = "#fff"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+  ctx.strokeStyle = "rgba(255,255,255,0.7)"; ctx.lineWidth = 1;
+  ctx.beginPath(); ctx.arc(cx, cy, r, 0, 2 * Math.PI); ctx.stroke();
+  for (const b of [90, 180, 270]) {                             // E S W ticks turn with the dial
+    const [ax, ay] = at(b, r - 3), [bx, by] = at(b, r + 1);
+    ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(bx, by); ctx.stroke();
+  }
+  ctx.textAlign = "center"; ctx.textBaseline = "middle";
   ctx.font = "bold 9px system-ui, sans-serif";
-  ctx.fillStyle = "#ff8a7a";                                    // N just outside the rim, at the top
-  ctx.fillText("N", cx + Math.cos(ang(0)) * (r + 7), cy + Math.sin(ang(0)) * (r + 7));
-  ctx.beginPath();
-  ctx.moveTo(cx + Math.cos(ang(0)) * (r - 3), cy + Math.sin(ang(0)) * (r - 3));
-  ctx.lineTo(cx + Math.cos(ang(0)) * (r + 1), cy + Math.sin(ang(0)) * (r + 1));
-  ctx.strokeStyle = "#ff8a7a"; ctx.lineWidth = 2; ctx.stroke();
-  if (wind.from != null && wind.mph >= 1) {
-    const to = ang(wind.from + 180), tail = ang(wind.from);
-    const hx = cx + Math.cos(to) * (r - 4), hy = cy + Math.sin(to) * (r - 4);
-    ctx.strokeStyle = "#7fd4ff"; ctx.fillStyle = "#7fd4ff"; ctx.lineWidth = 2;
-    ctx.beginPath(); ctx.moveTo(cx + Math.cos(tail) * (r - 4), cy + Math.sin(tail) * (r - 4)); ctx.lineTo(hx, hy); ctx.stroke();
+  ctx.fillStyle = "#ff8a7a"; ctx.strokeStyle = "#ff8a7a"; ctx.lineWidth = 2;   // N just outside the rim
+  ctx.fillText("N", ...at(0, r + 7));
+  ctx.beginPath(); ctx.moveTo(...at(0, r - 3)); ctx.lineTo(...at(0, r + 1)); ctx.stroke();
+  if (windy(wind)) {
+    const len = Math.min(r - 3, 6 + wind.mph * 0.8);           // ~14 mph reaches the rim
+    const to = ang(wind.from + 180);
+    const [tx, ty] = at(wind.from, len), [hx, hy] = at(wind.from + 180, len);
+    ctx.strokeStyle = "#7fd4ff"; ctx.fillStyle = "#7fd4ff"; ctx.lineWidth = Math.min(4, 1.5 + wind.mph / 10);
+    ctx.beginPath(); ctx.moveTo(tx, ty); ctx.lineTo(hx, hy); ctx.stroke();
     ctx.beginPath(); ctx.moveTo(hx, hy);
     ctx.lineTo(hx - Math.cos(to - 0.5) * 7, hy - Math.sin(to - 0.5) * 7);
     ctx.lineTo(hx - Math.cos(to + 0.5) * 7, hy - Math.sin(to + 0.5) * 7); ctx.closePath(); ctx.fill();
   }
   ctx.fillStyle = "#fff"; ctx.textAlign = "left"; ctx.font = "13px system-ui, sans-serif";
   const y0 = cy - ((lines.length - 1) * 17) / 2;
-  lines.forEach((l, k) => ctx.fillText(l, 2 * r + 36, y0 + k * 17));
+  lines.forEach((l, k) => ctx.fillText(l, 2 * r + 38, y0 + k * 17));
+  return top + bh;
+}
+
+// Notice when the hilltop station has no readings for this moment of the video: the readout
+// normally sits here, so say why it's missing.
+function drawStationDown(ctx, top) {
+  const text = "⚠ Weather station offline";
+  ctx.font = "bold 12px system-ui, sans-serif";
+  const bw = ctx.measureText(text).width + 20;
+  ctx.fillStyle = "rgba(0,0,0,0.55)";
+  ctx.beginPath(); ctx.roundRect(6, top, bw, 24, 8); ctx.fill();
+  ctx.fillStyle = "#ffb74a"; ctx.textAlign = "left"; ctx.textBaseline = "middle";
+  ctx.fillText(text, 16, top + 12.5);
 }
 
 // Drawn as SVG: the ⛶ character is missing from many phone and Linux fonts.
@@ -167,11 +217,14 @@ function panoViewer(v) {
     }
     const frac = img === vid && vid.duration ? vid.currentTime / vid.duration : 0;
     const wind = v.weather ? weatherAt(v.weather, frac) : null;
-    if (compass) for (let x = start; x < cw; x += w) drawCompass(ctx, x, w, wind);
-    if (wind) {
-      const facing = (((offset + cw / 2) % w + w) % w) / w * 360;   // bearing at the middle of the view
-      drawReadout(ctx, compass ? 30 : 6, wind, compass ? facing : null);
+    const facing = compass ? (((offset + cw / 2) % w + w) % w) / w * 360 : null;   // bearing mid-view
+    if (compass) {
+      for (let x = start; x < cw; x += w) drawCompass(ctx, x, w, wind && wind.live ? wind : null);
+      drawHeading(ctx, cw, facing);
     }
+    let top = compass ? 52 : 6;
+    if (wind && wind.live) top = drawReadout(ctx, top, wind, facing) + 6;
+    if (!wind || !wind.live) drawStationDown(ctx, top);
   }
 
   function frame() {
