@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T15:55:01Z",
-  "nodes_data_updated": "2026-12-03T15:50:04Z",
+  "updated": "2026-12-03T16:55:04Z",
+  "nodes_data_updated": "2026-12-03T16:50:05Z",
   "overall_status": "unknown",
   "thresholds_mph": {
     "gust_no_go": 25.0,
@@ -14,19 +14,19 @@
       "label": "North Ridge",
       "lat": 30.017359,
       "lon": -98.055174,
-      "node_status": "active",
+      "node_status": "stale",
       "status": "go",
       "reason": "winds within limits",
-      "wind_gust_mph": 6.93,
-      "wind_speed_mph": 2.24,
-      "wind_dir_deg": 245.0
+      "wind_gust_mph": 7.16,
+      "wind_speed_mph": 4.25,
+      "wind_dir_deg": 215.0
     },
     {
       "id": "HITHC-VALLEY-E",
       "label": "Valley East",
       "lat": 30.017007,
       "lon": -98.053447,
-      "node_status": "active",
+      "node_status": "stale",
       "status": "unknown",
       "reason": "no live wind data (station reporting null \u2014 sensor or integration issue, not necessarily calm conditions)",
       "wind_gust_mph": null,
