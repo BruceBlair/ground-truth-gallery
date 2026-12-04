@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T19:30:38Z",
+  "updated": "2026-12-04T20:30:26Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -9,15 +9,15 @@
     {
       "number": 1,
       "name": "This Afternoon",
-      "start": "2026-12-04T13:00:00-06:00",
+      "start": "2026-12-04T14:00:00-06:00",
       "end": "2026-12-04T18:00:00-06:00",
       "is_daytime": true,
-      "temp_f": 82,
-      "wind_speed": "0 to 5 mph",
+      "temp_f": 83,
+      "wind_speed": "5 mph",
       "wind_dir": "SE",
       "precip_pct": 0,
       "short": "Sunny",
-      "detail": "Sunny. High near 82, with temperatures falling to around 78 in the afternoon. Southeast wind 0 to 5 mph.",
+      "detail": "Sunny. High near 83, with temperatures falling to around 76 in the afternoon. Southeast wind around 5 mph.",
       "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
     },
     {
@@ -26,12 +26,12 @@
       "start": "2026-12-04T18:00:00-06:00",
       "end": "2026-12-05T06:00:00-06:00",
       "is_daytime": false,
-      "temp_f": 67,
+      "temp_f": 65,
       "wind_speed": "5 mph",
-      "wind_dir": "SSE",
-      "precip_pct": 15,
+      "wind_dir": "SE",
+      "precip_pct": 19,
       "short": "Mostly Cloudy then Slight Chance Rain Showers",
-      "detail": "A slight chance of rain showers after 3am. Mostly cloudy, with a low around 67. South southeast wind around 5 mph. Chance of precipitation is 20%.",
+      "detail": "A slight chance of rain showers after 3am. Mostly cloudy, with a low around 65. Southeast wind around 5 mph. Chance of precipitation is 20%.",
       "icon": "https://api.weather.gov/icons/land/night/bkn/rain_showers,20?size=medium"
     },
     {
@@ -43,10 +43,10 @@
       "temp_f": 81,
       "wind_speed": "5 to 15 mph",
       "wind_dir": "SSE",
-      "precip_pct": 36,
+      "precip_pct": 51,
       "short": "Chance Rain Showers",
-      "detail": "A chance of rain showers before 3pm. Mostly sunny, with a high near 81. South southeast wind 5 to 15 mph, with gusts as high as 35 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
-      "icon": "https://api.weather.gov/icons/land/day/rain_showers,40/rain_showers,20?size=medium"
+      "detail": "A chance of rain showers before 3pm. Mostly sunny, with a high near 81. South southeast wind 5 to 15 mph, with gusts as high as 35 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible.",
+      "icon": "https://api.weather.gov/icons/land/day/rain_showers,50/rain_showers,20?size=medium"
     },
     {
       "number": 4,
@@ -54,13 +54,13 @@
       "start": "2026-12-05T18:00:00-06:00",
       "end": "2026-12-06T06:00:00-06:00",
       "is_daytime": false,
-      "temp_f": 63,
-      "wind_speed": "10 to 15 mph",
-      "wind_dir": "SSW",
-      "precip_pct": 72,
-      "short": "Showers And Thunderstorms Likely",
-      "detail": "A slight chance of rain showers before midnight, then showers and thunderstorms likely. Mostly cloudy, with a low around 63. South southwest wind 10 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 70%.",
-      "icon": "https://api.weather.gov/icons/land/night/rain_showers,20/tsra_hi,70?size=medium"
+      "temp_f": 61,
+      "wind_speed": "5 to 10 mph",
+      "wind_dir": "SW",
+      "precip_pct": 53,
+      "short": "Partly Cloudy then Chance Showers And Thunderstorms",
+      "detail": "A chance of showers and thunderstorms after midnight. Partly cloudy, with a low around 61. Southwest wind 5 to 10 mph, with gusts as high as 35 mph. Chance of precipitation is 50%.",
+      "icon": "https://api.weather.gov/icons/land/night/sct/tsra_hi,50?size=medium"
     },
     {
       "number": 5,
@@ -68,13 +68,13 @@
       "start": "2026-12-06T06:00:00-06:00",
       "end": "2026-12-06T18:00:00-06:00",
       "is_daytime": true,
-      "temp_f": 73,
+      "temp_f": 72,
       "wind_speed": "10 to 15 mph",
       "wind_dir": "NW",
-      "precip_pct": 12,
-      "short": "Sunny",
-      "detail": "Sunny, with a high near 73. Northwest wind 10 to 15 mph, with gusts as high as 30 mph.",
-      "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
+      "precip_pct": 20,
+      "short": "Slight Chance Rain Showers then Sunny",
+      "detail": "A slight chance of rain showers before noon. Sunny, with a high near 72. Northwest wind 10 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 20%.",
+      "icon": "https://api.weather.gov/icons/land/day/rain_showers,20/few?size=medium"
     },
     {
       "number": 6,
@@ -82,13 +82,13 @@
       "start": "2026-12-06T18:00:00-06:00",
       "end": "2026-12-07T06:00:00-06:00",
       "is_daytime": false,
-      "temp_f": 42,
-      "wind_speed": "5 to 15 mph",
+      "temp_f": 43,
+      "wind_speed": "10 to 15 mph",
       "wind_dir": "NNW",
       "precip_pct": 0,
-      "short": "Clear",
-      "detail": "Clear, with a low around 42. North northwest wind 5 to 15 mph, with gusts as high as 30 mph.",
-      "icon": "https://api.weather.gov/icons/land/night/skc?size=medium"
+      "short": "Mostly Clear",
+      "detail": "Mostly clear, with a low around 43. North northwest wind 10 to 15 mph, with gusts as high as 30 mph.",
+      "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
     },
     {
       "number": 7,
@@ -96,13 +96,13 @@
       "start": "2026-12-07T06:00:00-06:00",
       "end": "2026-12-07T18:00:00-06:00",
       "is_daytime": true,
-      "temp_f": 60,
+      "temp_f": 59,
       "wind_speed": "5 to 15 mph",
       "wind_dir": "N",
       "precip_pct": 0,
       "short": "Sunny",
-      "detail": "Sunny, with a high near 60. North wind 5 to 15 mph, with gusts as high as 30 mph.",
-      "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
+      "detail": "Sunny, with a high near 59. North wind 5 to 15 mph, with gusts as high as 30 mph.",
+      "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
     },
     {
       "number": 8,
@@ -110,12 +110,12 @@
       "start": "2026-12-07T18:00:00-06:00",
       "end": "2026-12-08T06:00:00-06:00",
       "is_daytime": false,
-      "temp_f": 34,
+      "temp_f": 35,
       "wind_speed": "0 to 5 mph",
       "wind_dir": "NNE",
       "precip_pct": 0,
       "short": "Mostly Clear",
-      "detail": "Mostly clear, with a low around 34. North northeast wind 0 to 5 mph.",
+      "detail": "Mostly clear, with a low around 35. North northeast wind 0 to 5 mph.",
       "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
     },
     {
@@ -124,12 +124,12 @@
       "start": "2026-12-08T06:00:00-06:00",
       "end": "2026-12-08T18:00:00-06:00",
       "is_daytime": true,
-      "temp_f": 57,
+      "temp_f": 58,
       "wind_speed": "5 mph",
       "wind_dir": "NE",
-      "precip_pct": 0,
+      "precip_pct": 2,
       "short": "Mostly Sunny",
-      "detail": "Mostly sunny, with a high near 57. Northeast wind around 5 mph.",
+      "detail": "Mostly sunny, with a high near 58. Northeast wind around 5 mph.",
       "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
     },
     {
@@ -138,13 +138,13 @@
       "start": "2026-12-08T18:00:00-06:00",
       "end": "2026-12-09T06:00:00-06:00",
       "is_daytime": false,
-      "temp_f": 38,
+      "temp_f": 39,
       "wind_speed": "0 to 5 mph",
-      "wind_dir": "NE",
-      "precip_pct": 10,
-      "short": "Mostly Cloudy",
-      "detail": "Mostly cloudy, with a low around 38.",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
+      "wind_dir": "NNE",
+      "precip_pct": 15,
+      "short": "Mostly Cloudy then Slight Chance Rain Showers",
+      "detail": "A slight chance of rain showers after midnight. Mostly cloudy, with a low around 39. Chance of precipitation is 20%.",
+      "icon": "https://api.weather.gov/icons/land/night/bkn/rain_showers,20?size=medium"
     },
     {
       "number": 11,
@@ -152,13 +152,13 @@
       "start": "2026-12-09T06:00:00-06:00",
       "end": "2026-12-09T18:00:00-06:00",
       "is_daytime": true,
-      "temp_f": 55,
+      "temp_f": 57,
       "wind_speed": "5 mph",
       "wind_dir": "N",
-      "precip_pct": 17,
-      "short": "Slight Chance Rain Showers then Mostly Cloudy",
-      "detail": "A slight chance of rain showers before noon. Mostly cloudy, with a high near 55. Chance of precipitation is 20%.",
-      "icon": "https://api.weather.gov/icons/land/day/rain_showers,20/bkn?size=medium"
+      "precip_pct": 21,
+      "short": "Slight Chance Rain Showers",
+      "detail": "A slight chance of rain showers. Mostly cloudy, with a high near 57. Chance of precipitation is 20%.",
+      "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=medium"
     },
     {
       "number": 12,
@@ -166,12 +166,12 @@
       "start": "2026-12-09T18:00:00-06:00",
       "end": "2026-12-10T06:00:00-06:00",
       "is_daytime": false,
-      "temp_f": 32,
+      "temp_f": 35,
       "wind_speed": "0 to 5 mph",
-      "wind_dir": "NNW",
-      "precip_pct": 6,
+      "wind_dir": "NW",
+      "precip_pct": 3,
       "short": "Partly Cloudy",
-      "detail": "Partly cloudy, with a low around 32.",
+      "detail": "Partly cloudy, with a low around 35.",
       "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
     },
     {
@@ -180,12 +180,12 @@
       "start": "2026-12-10T06:00:00-06:00",
       "end": "2026-12-10T18:00:00-06:00",
       "is_daytime": true,
-      "temp_f": 62,
+      "temp_f": 63,
       "wind_speed": "5 mph",
       "wind_dir": "NW",
-      "precip_pct": 1,
+      "precip_pct": 2,
       "short": "Sunny",
-      "detail": "Sunny, with a high near 62.",
+      "detail": "Sunny, with a high near 63.",
       "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
     },
     {
@@ -194,12 +194,12 @@
       "start": "2026-12-10T18:00:00-06:00",
       "end": "2026-12-11T06:00:00-06:00",
       "is_daytime": false,
-      "temp_f": 31,
+      "temp_f": 32,
       "wind_speed": "0 mph",
       "wind_dir": "",
       "precip_pct": 1,
       "short": "Clear",
-      "detail": "Clear, with a low around 31.",
+      "detail": "Clear, with a low around 32.",
       "icon": "https://api.weather.gov/icons/land/night/skc?size=medium"
     }
   ]
