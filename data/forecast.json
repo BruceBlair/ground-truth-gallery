@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T22:30:21Z",
+  "updated": "2026-12-03T23:30:26Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -13,12 +13,12 @@
       "end": "2026-12-03T18:00:00-06:00",
       "is_daytime": true,
       "temp_f": 82,
-      "wind_speed": "0 to 5 mph",
+      "wind_speed": "5 mph",
       "wind_dir": "WSW",
       "precip_pct": 8,
-      "short": "Mostly Sunny",
-      "detail": "Mostly sunny, with a high near 82. West southwest wind 0 to 5 mph.",
-      "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
+      "short": "Sunny",
+      "detail": "Sunny. High near 82, with temperatures falling to around 77 in the afternoon. West southwest wind around 5 mph.",
+      "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
     },
     {
       "number": 2,
@@ -27,12 +27,12 @@
       "end": "2026-12-04T06:00:00-06:00",
       "is_daytime": false,
       "temp_f": 54,
-      "wind_speed": "0 mph",
-      "wind_dir": "",
+      "wind_speed": "0 to 5 mph",
+      "wind_dir": "W",
       "precip_pct": 0,
-      "short": "Mostly Clear",
-      "detail": "Mostly clear, with a low around 54. West wind around 0 mph.",
-      "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
+      "short": "Clear",
+      "detail": "Clear, with a low around 54. West wind 0 to 5 mph.",
+      "icon": "https://api.weather.gov/icons/land/night/skc?size=medium"
     },
     {
       "number": 3,
