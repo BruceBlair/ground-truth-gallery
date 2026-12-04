@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T16:55:01Z",
-  "nodes_data_updated": "2026-12-04T16:50:03Z",
+  "updated": "2026-12-04T18:00:01Z",
+  "nodes_data_updated": "2026-12-04T17:55:03Z",
   "overall_status": "unknown",
   "thresholds_mph": {
     "gust_no_go": 25.0,
@@ -14,7 +14,7 @@
       "label": "North Ridge",
       "lat": 30.017359,
       "lon": -98.055174,
-      "node_status": "stale",
+      "node_status": "offline",
       "status": "go",
       "reason": "winds within limits",
       "wind_gust_mph": 9.84,
