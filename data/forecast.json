@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:30:02Z",
+  "updated": "2026-12-04T19:30:38Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -8,17 +8,17 @@
   "periods": [
     {
       "number": 1,
-      "name": "Today",
-      "start": "2026-12-04T11:00:00-06:00",
+      "name": "This Afternoon",
+      "start": "2026-12-04T13:00:00-06:00",
       "end": "2026-12-04T18:00:00-06:00",
       "is_daytime": true,
       "temp_f": 82,
-      "wind_speed": "5 mph",
-      "wind_dir": "S",
+      "wind_speed": "0 to 5 mph",
+      "wind_dir": "SE",
       "precip_pct": 0,
       "short": "Sunny",
-      "detail": "Sunny, with a high near 82. South wind around 5 mph.",
-      "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
+      "detail": "Sunny. High near 82, with temperatures falling to around 78 in the afternoon. Southeast wind 0 to 5 mph.",
+      "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
     },
     {
       "number": 2,
