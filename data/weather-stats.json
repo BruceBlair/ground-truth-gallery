@@ -3,7 +3,7 @@
     "HITHC-RIDGE-N": {
       "label": "North Ridge",
       "online_since": "2026-06-05",
-      "readings": 1829411,
+      "readings": 1833120,
       "rain_total_in": 11.8,
       "wettest_day": "2026-07-16",
       "wettest_day_in": 2.07
@@ -11,7 +11,7 @@
     "HITHC-VALLEY-E": {
       "label": "Valley East",
       "online_since": "2026-06-20",
-      "readings": 1150452,
+      "readings": 1151150,
       "rain_total_in": 10.98,
       "wettest_day": "2026-07-16",
       "wettest_day_in": 1.94
@@ -27,7 +27,7 @@
   },
   "online_since": "2026-06-05",
   "days_online": 183,
-  "readings": 4461201,
+  "readings": 4465608,
   "rain_avg_in": 10.7,
   "record_high": {
     "temp_f": 103.1,
@@ -46,5 +46,5 @@
     "valley_warmer_nights": 5,
     "median_diff_f": -0.1
   },
-  "updated": "2026-12-05T12:15:33Z"
+  "updated": "2026-12-05T18:15:13Z"
 }
