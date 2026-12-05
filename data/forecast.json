@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:30:23Z",
+  "updated": "2026-12-05T15:30:02Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -9,16 +9,16 @@
     {
       "number": 1,
       "name": "Today",
-      "start": "2026-12-05T08:00:00-06:00",
+      "start": "2026-12-05T09:00:00-06:00",
       "end": "2026-12-05T18:00:00-06:00",
       "is_daytime": true,
       "temp_f": 81,
       "wind_speed": "5 to 15 mph",
       "wind_dir": "S",
-      "precip_pct": 38,
+      "precip_pct": 32,
       "short": "Chance Rain Showers",
-      "detail": "A chance of rain showers and patchy fog before 3pm. Partly sunny, with a high near 81. South wind 5 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
-      "icon": "https://api.weather.gov/icons/land/day/rain_showers,40/rain_showers,20?size=medium"
+      "detail": "A chance of rain showers before 3pm. Partly sunny, with a high near 81. South wind 5 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 30%.",
+      "icon": "https://api.weather.gov/icons/land/day/rain_showers,30?size=medium"
     },
     {
       "number": 2,
