@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:30:24Z",
+  "updated": "2026-12-06T08:30:10Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -9,16 +9,16 @@
     {
       "number": 1,
       "name": "Overnight",
-      "start": "2026-12-06T00:00:00-06:00",
+      "start": "2026-12-06T02:00:00-06:00",
       "end": "2026-12-06T06:00:00-06:00",
       "is_daytime": false,
       "temp_f": 62,
-      "wind_speed": "5 mph",
-      "wind_dir": "SW",
+      "wind_speed": "0 mph",
+      "wind_dir": "",
       "precip_pct": 62,
       "short": "Showers And Thunderstorms Likely",
-      "detail": "Showers and thunderstorms likely. Mostly cloudy. Low around 62, with temperatures rising to around 67 overnight. Southwest wind around 5 mph, with gusts as high as 20 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible.",
-      "icon": "https://api.weather.gov/icons/land/night/tsra_sct,60?size=medium"
+      "detail": "Showers and thunderstorms likely. Mostly cloudy. Low around 62, with temperatures rising to around 67 overnight. West southwest wind around 0 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible.",
+      "icon": "https://api.weather.gov/icons/land/night/tsra_hi,60?size=medium"
     },
     {
       "number": 2,
@@ -27,11 +27,11 @@
       "end": "2026-12-06T18:00:00-06:00",
       "is_daytime": true,
       "temp_f": 71,
-      "wind_speed": "10 to 15 mph",
+      "wind_speed": "5 to 15 mph",
       "wind_dir": "NW",
       "precip_pct": 8,
       "short": "Sunny",
-      "detail": "Sunny. High near 71, with temperatures falling to around 67 in the afternoon. Northwest wind 10 to 15 mph, with gusts as high as 30 mph. New rainfall amounts less than a tenth of an inch possible.",
+      "detail": "Sunny. High near 71, with temperatures falling to around 67 in the afternoon. Northwest wind 5 to 15 mph, with gusts as high as 30 mph.",
       "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
     },
     {
