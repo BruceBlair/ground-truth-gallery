@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T04:30:17Z",
+  "updated": "2026-12-07T05:30:04Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -13,11 +13,11 @@
       "end": "2026-12-07T06:00:00-06:00",
       "is_daytime": false,
       "temp_f": 41,
-      "wind_speed": "5 to 15 mph",
+      "wind_speed": "10 to 15 mph",
       "wind_dir": "N",
       "precip_pct": 0,
       "short": "Mostly Clear",
-      "detail": "Mostly clear, with a low around 41. North wind 5 to 15 mph, with gusts as high as 30 mph.",
+      "detail": "Mostly clear, with a low around 41. North wind 10 to 15 mph, with gusts as high as 30 mph.",
       "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
     },
     {
