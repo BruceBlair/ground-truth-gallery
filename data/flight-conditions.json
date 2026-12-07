@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T14:55:04Z",
-  "nodes_data_updated": "2026-12-07T14:55:01Z",
+  "updated": "2026-12-07T15:55:05Z",
+  "nodes_data_updated": "2026-12-07T15:55:03Z",
   "overall_status": "unknown",
   "thresholds_mph": {
     "gust_no_go": 25.0,
@@ -16,10 +16,10 @@
       "lon": -98.055174,
       "node_status": "active",
       "status": "caution",
-      "reason": "gust 22 mph >= 15",
-      "wind_gust_mph": 21.7,
-      "wind_speed_mph": 7.83,
-      "wind_dir_deg": 5.0
+      "reason": "gust 16 mph >= 15",
+      "wind_gust_mph": 15.66,
+      "wind_speed_mph": 9.84,
+      "wind_dir_deg": 33.0
     },
     {
       "id": "HITHC-VALLEY-E",
