@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:30:32Z",
+  "updated": "2026-12-08T16:00:02Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -9,13 +9,13 @@
     {
       "number": 1,
       "name": "Today",
-      "start": "2026-12-08T08:00:00-06:00",
+      "start": "2026-12-08T09:00:00-06:00",
       "end": "2026-12-08T18:00:00-06:00",
       "is_daytime": true,
       "temp_f": 58,
       "wind_speed": "0 to 5 mph",
       "wind_dir": "ENE",
-      "precip_pct": 13,
+      "precip_pct": 14,
       "short": "Slight Chance Rain Showers then Partly Sunny",
       "detail": "A slight chance of rain showers before noon. Partly sunny, with a high near 58. East northeast wind 0 to 5 mph.",
       "icon": "https://api.weather.gov/icons/land/day/rain_showers/bkn?size=medium"
