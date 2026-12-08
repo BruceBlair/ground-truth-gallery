@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:30:05Z",
+  "updated": "2026-12-08T13:30:30Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -8,21 +8,7 @@
   "periods": [
     {
       "number": 1,
-      "name": "Overnight",
-      "start": "2026-12-08T05:00:00-06:00",
-      "end": "2026-12-08T06:00:00-06:00",
-      "is_daytime": false,
-      "temp_f": 35,
-      "wind_speed": "0 mph",
-      "wind_dir": "",
-      "precip_pct": 0,
-      "short": "Mostly Clear",
-      "detail": "Mostly clear, with a low around 35. North wind around 0 mph.",
-      "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
-    },
-    {
-      "number": 2,
-      "name": "Tuesday",
+      "name": "Today",
       "start": "2026-12-08T06:00:00-06:00",
       "end": "2026-12-08T18:00:00-06:00",
       "is_daytime": true,
@@ -30,13 +16,13 @@
       "wind_speed": "0 to 5 mph",
       "wind_dir": "ENE",
       "precip_pct": 13,
-      "short": "Slight Chance Rain Showers then Mostly Sunny",
-      "detail": "A slight chance of rain showers before noon. Mostly sunny, with a high near 58. East northeast wind 0 to 5 mph.",
-      "icon": "https://api.weather.gov/icons/land/day/rain_showers/sct?size=medium"
+      "short": "Slight Chance Rain Showers then Partly Sunny",
+      "detail": "A slight chance of rain showers before noon. Partly sunny, with a high near 58. East northeast wind 0 to 5 mph.",
+      "icon": "https://api.weather.gov/icons/land/day/rain_showers/bkn?size=medium"
     },
     {
-      "number": 3,
-      "name": "Tuesday Night",
+      "number": 2,
+      "name": "Tonight",
       "start": "2026-12-08T18:00:00-06:00",
       "end": "2026-12-09T06:00:00-06:00",
       "is_daytime": false,
@@ -49,7 +35,7 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn/rain_showers,40?size=medium"
     },
     {
-      "number": 4,
+      "number": 3,
       "name": "Wednesday",
       "start": "2026-12-09T06:00:00-06:00",
       "end": "2026-12-09T18:00:00-06:00",
@@ -59,11 +45,11 @@
       "wind_dir": "NNW",
       "precip_pct": 40,
       "short": "Chance Rain Showers then Mostly Cloudy",
-      "detail": "A chance of rain showers before noon. Mostly cloudy, with a high near 63. North northwest wind 0 to 5 mph. Chance of precipitation is 40%.",
+      "detail": "A chance of rain showers before noon. Mostly cloudy, with a high near 63. North northwest wind 0 to 5 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
       "icon": "https://api.weather.gov/icons/land/day/rain_showers,40/bkn?size=medium"
     },
     {
-      "number": 5,
+      "number": 4,
       "name": "Wednesday Night",
       "start": "2026-12-09T18:00:00-06:00",
       "end": "2026-12-10T06:00:00-06:00",
@@ -77,7 +63,7 @@
       "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
     },
     {
-      "number": 6,
+      "number": 5,
       "name": "Thursday",
       "start": "2026-12-10T06:00:00-06:00",
       "end": "2026-12-10T18:00:00-06:00",
@@ -91,7 +77,7 @@
       "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
     },
     {
-      "number": 7,
+      "number": 6,
       "name": "Thursday Night",
       "start": "2026-12-10T18:00:00-06:00",
       "end": "2026-12-11T06:00:00-06:00",
@@ -105,7 +91,7 @@
       "icon": "https://api.weather.gov/icons/land/night/skc?size=medium"
     },
     {
-      "number": 8,
+      "number": 7,
       "name": "Friday",
       "start": "2026-12-11T06:00:00-06:00",
       "end": "2026-12-11T18:00:00-06:00",
@@ -119,7 +105,7 @@
       "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
     },
     {
-      "number": 9,
+      "number": 8,
       "name": "Friday Night",
       "start": "2026-12-11T18:00:00-06:00",
       "end": "2026-12-12T06:00:00-06:00",
@@ -133,7 +119,7 @@
       "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
     },
     {
-      "number": 10,
+      "number": 9,
       "name": "Saturday",
       "start": "2026-12-12T06:00:00-06:00",
       "end": "2026-12-12T18:00:00-06:00",
@@ -143,11 +129,11 @@
       "wind_dir": "SSW",
       "precip_pct": 1,
       "short": "Mostly Sunny",
-      "detail": "Mostly sunny, with a high near 75.",
+      "detail": "Mostly sunny, with a high near 75. South southwest wind 5 to 10 mph, with gusts as high as 25 mph.",
       "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
     },
     {
-      "number": 11,
+      "number": 10,
       "name": "Saturday Night",
       "start": "2026-12-12T18:00:00-06:00",
       "end": "2026-12-13T06:00:00-06:00",
@@ -161,7 +147,7 @@
       "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
     },
     {
-      "number": 12,
+      "number": 11,
       "name": "Sunday",
       "start": "2026-12-13T06:00:00-06:00",
       "end": "2026-12-13T18:00:00-06:00",
@@ -175,7 +161,7 @@
       "icon": "https://api.weather.gov/icons/land/day/sct/rain_showers,20?size=medium"
     },
     {
-      "number": 13,
+      "number": 12,
       "name": "Sunday Night",
       "start": "2026-12-13T18:00:00-06:00",
       "end": "2026-12-14T06:00:00-06:00",
@@ -189,7 +175,7 @@
       "icon": "https://api.weather.gov/icons/land/night/rain_showers,20/sct?size=medium"
     },
     {
-      "number": 14,
+      "number": 13,
       "name": "Monday",
       "start": "2026-12-14T06:00:00-06:00",
       "end": "2026-12-14T18:00:00-06:00",
@@ -201,6 +187,20 @@
       "short": "Sunny",
       "detail": "Sunny, with a high near 58.",
       "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
+    },
+    {
+      "number": 14,
+      "name": "Monday Night",
+      "start": "2026-12-14T18:00:00-06:00",
+      "end": "2026-12-15T06:00:00-06:00",
+      "is_daytime": false,
+      "temp_f": 33,
+      "wind_speed": "0 to 5 mph",
+      "wind_dir": "NNW",
+      "precip_pct": 7,
+      "short": "Mostly Clear",
+      "detail": "Mostly clear, with a low around 33.",
+      "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
     }
   ]
 }
