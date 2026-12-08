@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T09:40:06Z",
+  "updated": "2026-12-08T10:40:01Z",
   "networks_configured": {
     "wunderground": true,
     "ecowitt": false
@@ -13,12 +13,12 @@
       "distance_mi": 0.3,
       "approx_lat": 30.01,
       "approx_lon": -98.03,
-      "temp_f": 36,
+      "temp_f": 35,
       "humidity_pct": 97,
       "wind_speed_mph": 0,
       "wind_gust_mph": 0,
-      "pressure_in": 29.15,
-      "last_updated": "2026-12-08T09:39:54Z"
+      "pressure_in": 29.14,
+      "last_updated": "2026-12-08T10:39:50Z"
     },
     {
       "id": "wu-2",
@@ -27,11 +27,11 @@
       "approx_lat": 30.0,
       "approx_lon": -98.04,
       "temp_f": 36,
-      "humidity_pct": 94,
+      "humidity_pct": 95,
       "wind_speed_mph": 0,
       "wind_gust_mph": 0,
       "pressure_in": 30.0,
-      "last_updated": "2026-12-08T09:39:55Z"
+      "last_updated": "2026-12-08T10:39:55Z"
     },
     {
       "id": "wu-3",
@@ -40,11 +40,11 @@
       "approx_lat": 30.02,
       "approx_lon": -98.03,
       "temp_f": 39,
-      "humidity_pct": 94,
-      "wind_speed_mph": 1,
+      "humidity_pct": 95,
+      "wind_speed_mph": 0,
       "wind_gust_mph": 1,
-      "pressure_in": 29.9,
-      "last_updated": "2026-12-08T09:39:00Z"
+      "pressure_in": 29.89,
+      "last_updated": "2026-12-08T10:39:00Z"
     },
     {
       "id": "wu-4",
@@ -52,12 +52,12 @@
       "distance_mi": 1.0,
       "approx_lat": 30.0,
       "approx_lon": -98.05,
-      "temp_f": 35,
+      "temp_f": 34,
       "humidity_pct": 97,
       "wind_speed_mph": 0,
       "wind_gust_mph": 0,
-      "pressure_in": 30.07,
-      "last_updated": "2026-12-08T09:40:04Z"
+      "pressure_in": 30.05,
+      "last_updated": "2026-12-08T10:39:47Z"
     },
     {
       "id": "wu-5",
@@ -65,12 +65,12 @@
       "distance_mi": 1.2,
       "approx_lat": 30.01,
       "approx_lon": -98.01,
-      "temp_f": 34,
+      "temp_f": 35,
       "humidity_pct": 92,
       "wind_speed_mph": 0,
       "wind_gust_mph": 0,
-      "pressure_in": 30.23,
-      "last_updated": "2026-12-08T09:30:00Z"
+      "pressure_in": 30.22,
+      "last_updated": "2026-12-08T10:30:00Z"
     },
     {
       "id": "wu-6",
@@ -79,11 +79,11 @@
       "approx_lat": 30.01,
       "approx_lon": -98.01,
       "temp_f": 38,
-      "humidity_pct": 94,
+      "humidity_pct": 95,
       "wind_speed_mph": 0,
       "wind_gust_mph": 0,
       "pressure_in": 29.11,
-      "last_updated": "2026-12-08T09:38:00Z"
+      "last_updated": "2026-12-08T10:38:00Z"
     },
     {
       "id": "wu-7",
@@ -92,11 +92,11 @@
       "approx_lat": 30.02,
       "approx_lon": -98.05,
       "temp_f": 37,
-      "humidity_pct": 93,
+      "humidity_pct": 92,
       "wind_speed_mph": 0,
       "wind_gust_mph": 1,
-      "pressure_in": 30.22,
-      "last_updated": "2026-12-08T09:30:00Z"
+      "pressure_in": 30.21,
+      "last_updated": "2026-12-08T10:30:00Z"
     },
     {
       "id": "wu-8",
@@ -104,12 +104,12 @@
       "distance_mi": 1.4,
       "approx_lat": 30.02,
       "approx_lon": -98.01,
-      "temp_f": 36,
+      "temp_f": 35,
       "humidity_pct": 96,
       "wind_speed_mph": 1,
       "wind_gust_mph": 2,
-      "pressure_in": 30.28,
-      "last_updated": "2026-12-08T09:30:00Z"
+      "pressure_in": 30.24,
+      "last_updated": "2026-12-08T10:30:00Z"
     },
     {
       "id": "wu-9",
@@ -117,12 +117,12 @@
       "distance_mi": 1.5,
       "approx_lat": 30.02,
       "approx_lon": -98.06,
-      "temp_f": 40,
-      "humidity_pct": 89,
-      "wind_speed_mph": 0,
+      "temp_f": 37,
+      "humidity_pct": 94,
+      "wind_speed_mph": 2,
       "wind_gust_mph": 2,
       "pressure_in": 30.35,
-      "last_updated": "2026-12-08T09:40:03Z"
+      "last_updated": "2026-12-08T10:40:02Z"
     },
     {
       "id": "wu-10",
@@ -131,11 +131,11 @@
       "approx_lat": 30.0,
       "approx_lon": -98.01,
       "temp_f": 32,
-      "humidity_pct": 96,
-      "wind_speed_mph": 0,
-      "wind_gust_mph": 1,
-      "pressure_in": 29.42,
-      "last_updated": "2026-12-08T09:38:00Z"
+      "humidity_pct": 97,
+      "wind_speed_mph": 1,
+      "wind_gust_mph": 2,
+      "pressure_in": 29.41,
+      "last_updated": "2026-12-08T10:39:00Z"
     }
   ]
 }
