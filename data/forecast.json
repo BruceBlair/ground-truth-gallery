@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T04:30:10Z",
+  "updated": "2026-12-09T05:30:22Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -9,16 +9,16 @@
     {
       "number": 1,
       "name": "Tonight",
-      "start": "2026-12-08T22:00:00-06:00",
+      "start": "2026-12-08T23:00:00-06:00",
       "end": "2026-12-09T06:00:00-06:00",
       "is_daytime": false,
       "temp_f": 43,
       "wind_speed": "0 mph",
       "wind_dir": "",
-      "precip_pct": 36,
+      "precip_pct": 29,
       "short": "Chance Rain Showers",
-      "detail": "A chance of rain showers. Mostly cloudy, with a low around 43. North wind around 0 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
-      "icon": "https://api.weather.gov/icons/land/night/rain_showers/rain_showers,40?size=medium"
+      "detail": "A chance of rain showers. Cloudy, with a low around 43. North wind around 0 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
+      "icon": "https://api.weather.gov/icons/land/night/rain_showers/rain_showers,30?size=medium"
     },
     {
       "number": 2,
