@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T10:30:09Z",
+  "updated": "2026-12-09T11:30:33Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -9,7 +9,7 @@
     {
       "number": 1,
       "name": "Overnight",
-      "start": "2026-12-09T04:00:00-06:00",
+      "start": "2026-12-09T05:00:00-06:00",
       "end": "2026-12-09T06:00:00-06:00",
       "is_daytime": false,
       "temp_f": 43,
@@ -17,7 +17,7 @@
       "wind_dir": "",
       "precip_pct": 29,
       "short": "Chance Rain Showers",
-      "detail": "A chance of rain showers. Mostly cloudy. Low around 43, with temperatures rising to around 49 overnight. North northwest wind around 0 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
+      "detail": "A chance of rain showers. Mostly cloudy. Low around 43, with temperatures rising to around 47 overnight. Wind around 0 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
       "icon": "https://api.weather.gov/icons/land/night/rain_showers,30?size=medium"
     },
     {
