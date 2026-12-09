@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:30:10Z",
+  "updated": "2026-12-09T15:30:28Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -14,11 +14,11 @@
       "is_daytime": true,
       "temp_f": 67,
       "wind_speed": "0 to 10 mph",
-      "wind_dir": "NNW",
+      "wind_dir": "NW",
       "precip_pct": 20,
-      "short": "Slight Chance Rain Showers then Mostly Sunny",
-      "detail": "A slight chance of rain showers before 9am. Mostly sunny, with a high near 67. North northwest wind 0 to 10 mph. Chance of precipitation is 20%.",
-      "icon": "https://api.weather.gov/icons/land/day/rain_showers,20/sct?size=medium"
+      "short": "Slight Chance Rain Showers then Partly Sunny",
+      "detail": "A slight chance of rain showers before 9am. Partly sunny, with a high near 67. Northwest wind 0 to 10 mph. Chance of precipitation is 20%.",
+      "icon": "https://api.weather.gov/icons/land/day/rain_showers,20/bkn?size=medium"
     },
     {
       "number": 2,
