@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T17:30:17Z",
+  "updated": "2026-12-09T18:30:28Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -8,14 +8,14 @@
   "periods": [
     {
       "number": 1,
-      "name": "Today",
-      "start": "2026-12-09T10:00:00-06:00",
+      "name": "This Afternoon",
+      "start": "2026-12-09T12:00:00-06:00",
       "end": "2026-12-09T18:00:00-06:00",
       "is_daytime": true,
       "temp_f": 67,
       "wind_speed": "5 mph",
       "wind_dir": "NNW",
-      "precip_pct": 2,
+      "precip_pct": 0,
       "short": "Mostly Sunny",
       "detail": "Mostly sunny, with a high near 67. North northwest wind around 5 mph.",
       "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
