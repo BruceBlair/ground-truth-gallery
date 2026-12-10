@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T13:55:01Z",
+  "updated": "2026-12-10T14:55:04Z",
   "nodes": [
     {
       "id": "HITHC-RIDGE-N",
@@ -11,16 +11,16 @@
       "camera_snapshot_url": "snapshots/HITHC-RIDGE-N-latest.jpg",
       "status": "active",
       "current": {
-        "timestamp": "2026-12-10T13:53:59Z",
-        "temp_f": 49.82,
-        "humidity_pct": 48.0,
-        "pressure_msl_inhg": 30.42,
-        "wind_speed_mph": 4.47,
-        "wind_dir_deg": 21.0,
-        "wind_gust_mph": 10.29,
+        "timestamp": "2026-12-10T14:54:59Z",
+        "temp_f": 53.24,
+        "humidity_pct": 42.0,
+        "pressure_msl_inhg": 30.45,
+        "wind_speed_mph": 7.83,
+        "wind_dir_deg": 0.0,
+        "wind_gust_mph": 21.7,
         "rain_rate_in_hr": 0.0,
         "rain_daily_in": 0.0,
-        "battery_pct": 64.0,
+        "battery_pct": 76.0,
         "rssi_dbm": null
       }
     },
@@ -33,10 +33,10 @@
       "has_camera": false,
       "status": "active",
       "current": {
-        "timestamp": "2026-12-10T13:53:56Z",
+        "timestamp": "2026-12-10T14:54:56Z",
         "temp_f": null,
         "humidity_pct": null,
-        "pressure_msl_inhg": 30.13,
+        "pressure_msl_inhg": 30.15,
         "wind_speed_mph": null,
         "wind_dir_deg": null,
         "wind_gust_mph": null,
