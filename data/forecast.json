@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T07:30:05Z",
+  "updated": "2026-12-11T08:30:02Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -9,15 +9,15 @@
     {
       "number": 1,
       "name": "Overnight",
-      "start": "2026-12-11T00:00:00-06:00",
+      "start": "2026-12-11T02:00:00-06:00",
       "end": "2026-12-11T06:00:00-06:00",
       "is_daytime": false,
       "temp_f": 34,
-      "wind_speed": "0 to 5 mph",
-      "wind_dir": "W",
+      "wind_speed": "0 mph",
+      "wind_dir": "",
       "precip_pct": 0,
       "short": "Clear",
-      "detail": "Clear, with a low around 34. West wind 0 to 5 mph.",
+      "detail": "Clear, with a low around 34. West northwest wind around 0 mph.",
       "icon": "https://api.weather.gov/icons/land/night/skc?size=medium"
     },
     {
