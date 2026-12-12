@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T23:55:02Z",
-  "nodes_data_updated": "2026-12-11T23:50:01Z",
+  "updated": "2026-12-12T00:55:06Z",
+  "nodes_data_updated": "2026-12-12T00:55:01Z",
   "overall_status": "unknown",
   "thresholds_mph": {
     "gust_no_go": 25.0,
@@ -17,9 +17,9 @@
       "node_status": "active",
       "status": "go",
       "reason": "winds within limits",
-      "wind_gust_mph": 8.72,
-      "wind_speed_mph": 2.91,
-      "wind_dir_deg": 178.0
+      "wind_gust_mph": 6.49,
+      "wind_speed_mph": 3.58,
+      "wind_dir_deg": 182.0
     },
     {
       "id": "HITHC-VALLEY-E",
@@ -27,11 +27,11 @@
       "lat": 30.017007,
       "lon": -98.053447,
       "node_status": "active",
-      "status": "unknown",
-      "reason": "no live wind data (station reporting null \u2014 sensor or integration issue, not necessarily calm conditions)",
-      "wind_gust_mph": null,
-      "wind_speed_mph": null,
-      "wind_dir_deg": null
+      "status": "go",
+      "reason": "winds within limits",
+      "wind_gust_mph": 0.0,
+      "wind_speed_mph": 0.0,
+      "wind_dir_deg": 311.0
     },
     {
       "id": "HITHC-RIDGE-S",

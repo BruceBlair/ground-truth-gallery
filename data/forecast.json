@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T00:00:02Z",
+  "updated": "2026-12-12T00:30:25Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -13,11 +13,11 @@
       "end": "2026-12-11T18:00:00-06:00",
       "is_daytime": true,
       "temp_f": 68,
-      "wind_speed": "10 mph",
+      "wind_speed": "5 mph",
       "wind_dir": "SSE",
       "precip_pct": 13,
       "short": "Chance Rain Showers",
-      "detail": "A chance of rain showers. Mostly sunny. High near 68, with temperatures falling to around 61 in the afternoon. South southeast wind around 10 mph, with gusts as high as 25 mph. New rainfall amounts less than a tenth of an inch possible.",
+      "detail": "A chance of rain showers. Partly sunny. High near 68, with temperatures falling to around 61 in the afternoon. South southeast wind around 5 mph, with gusts as high as 20 mph. New rainfall amounts less than a tenth of an inch possible.",
       "icon": "https://api.weather.gov/icons/land/day/rain_showers?size=medium"
     },
     {
