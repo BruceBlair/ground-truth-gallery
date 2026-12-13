@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T07:30:07Z",
+  "updated": "2026-12-13T08:30:23Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -9,16 +9,16 @@
     {
       "number": 1,
       "name": "Overnight",
-      "start": "2026-12-13T01:00:00-06:00",
+      "start": "2026-12-13T02:00:00-06:00",
       "end": "2026-12-13T06:00:00-06:00",
       "is_daytime": false,
       "temp_f": 51,
       "wind_speed": "0 to 5 mph",
       "wind_dir": "NNE",
       "precip_pct": 0,
-      "short": "Mostly Cloudy",
-      "detail": "Mostly cloudy, with a low around 51. North northeast wind 0 to 5 mph.",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
+      "short": "Patchy Fog",
+      "detail": "Patchy fog before 3am. Cloudy, with a low around 51. North northeast wind 0 to 5 mph.",
+      "icon": "https://api.weather.gov/icons/land/night/fog?size=medium"
     },
     {
       "number": 2,
