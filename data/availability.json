@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:05:30Z",
+  "updated": "2026-12-16T06:05:13Z",
   "coverage_phases": [
     {
       "start": "2026-03-10",
@@ -2259,9 +2259,17 @@
       "video_continuous": true,
       "video_events": true,
       "video_founding": false,
-      "timelapse": false
+      "timelapse": true
     },
     "2026-12-15": {
+      "photos": false,
+      "weather": true,
+      "video_continuous": true,
+      "video_events": true,
+      "video_founding": false,
+      "timelapse": false
+    },
+    "2026-12-16": {
       "photos": false,
       "weather": true,
       "video_continuous": true,
