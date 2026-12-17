@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:30:11Z",
+  "updated": "2026-12-17T09:30:13Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -9,15 +9,15 @@
     {
       "number": 1,
       "name": "Overnight",
-      "start": "2026-12-17T01:00:00-06:00",
+      "start": "2026-12-17T03:00:00-06:00",
       "end": "2026-12-17T06:00:00-06:00",
       "is_daytime": false,
       "temp_f": 37,
-      "wind_speed": "0 to 5 mph",
+      "wind_speed": "5 mph",
       "wind_dir": "NNW",
       "precip_pct": 0,
       "short": "Mostly Clear",
-      "detail": "Mostly clear, with a low around 37. North northwest wind 0 to 5 mph.",
+      "detail": "Mostly clear. Low around 37, with temperatures rising to around 43 overnight. North northwest wind around 5 mph.",
       "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
     },
     {
@@ -28,10 +28,10 @@
       "is_daytime": true,
       "temp_f": 61,
       "wind_speed": "0 to 10 mph",
-      "wind_dir": "N",
+      "wind_dir": "NNE",
       "precip_pct": 0,
       "short": "Mostly Sunny",
-      "detail": "Mostly sunny. High near 61, with temperatures falling to around 56 in the afternoon. North wind 0 to 10 mph, with gusts as high as 20 mph.",
+      "detail": "Mostly sunny. High near 61, with temperatures falling to around 56 in the afternoon. North northeast wind 0 to 10 mph, with gusts as high as 20 mph.",
       "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
     },
     {
