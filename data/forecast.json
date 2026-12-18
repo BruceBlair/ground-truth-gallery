@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T02:30:26Z",
+  "updated": "2026-12-18T03:30:01Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -13,11 +13,11 @@
       "end": "2026-12-18T06:00:00-06:00",
       "is_daytime": false,
       "temp_f": 35,
-      "wind_speed": "0 mph",
-      "wind_dir": "",
+      "wind_speed": "0 to 5 mph",
+      "wind_dir": "NE",
       "precip_pct": 0,
       "short": "Partly Cloudy",
-      "detail": "Partly cloudy, with a low around 35. Northeast wind around 0 mph.",
+      "detail": "Partly cloudy, with a low around 35. Northeast wind 0 to 5 mph.",
       "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
     },
     {
