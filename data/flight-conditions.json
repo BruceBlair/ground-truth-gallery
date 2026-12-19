@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T23:55:04Z",
-  "nodes_data_updated": "2026-12-18T23:55:01Z",
+  "updated": "2026-12-19T01:00:01Z",
+  "nodes_data_updated": "2026-12-19T00:55:06Z",
   "overall_status": "unknown",
   "thresholds_mph": {
     "gust_no_go": 25.0,
@@ -15,11 +15,11 @@
       "lat": 30.017359,
       "lon": -98.055174,
       "node_status": "active",
-      "status": "go",
-      "reason": "winds within limits",
-      "wind_gust_mph": 7.83,
-      "wind_speed_mph": 3.58,
-      "wind_dir_deg": 13.0
+      "status": "caution",
+      "reason": "gust 16 mph >= 15",
+      "wind_gust_mph": 16.33,
+      "wind_speed_mph": 12.08,
+      "wind_dir_deg": 354.0
     },
     {
       "id": "HITHC-VALLEY-E",
@@ -29,9 +29,9 @@
       "node_status": "active",
       "status": "go",
       "reason": "winds within limits",
-      "wind_gust_mph": 3.36,
-      "wind_speed_mph": 3.36,
-      "wind_dir_deg": 259.0
+      "wind_gust_mph": 2.91,
+      "wind_speed_mph": 0.0,
+      "wind_dir_deg": 45.0
     },
     {
       "id": "HITHC-RIDGE-S",
