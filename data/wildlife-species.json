@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T11:30:07Z",
-  "source_manifest_updated": "2026-12-13T17:30:40",
+  "updated": "2026-12-20T12:30:01Z",
+  "source_manifest_updated": "2026-12-20T12:21:32",
   "species_count": 149,
   "skipped": {
     "non_species_labels": 122216,
@@ -879,9 +879,9 @@
       "representative_audio_clip": null,
       "curated": false,
       "first_identified": "2026-12-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-20",
       "gone_quiet": false,
-      "total_detections": 127,
+      "total_detections": 129,
       "hourly_activity": [
         0,
         0,
@@ -894,8 +894,8 @@
         0,
         0,
         0,
-        0,
-        0,
+        1,
+        1,
         0,
         30,
         45,
