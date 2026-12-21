@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:55:03Z",
+  "updated": "2026-12-21T11:55:01Z",
   "overall_flood_risk": "normal",
   "note": "Soil-moisture thresholds are illustrative placeholders, not yet calibrated against a real flood event at this property.",
   "stations": [
@@ -12,31 +12,31 @@
       "soil_sensor_installed": false,
       "soil_moisture_pct": null,
       "soil_channels_pct": null,
-      "rain_rate_in_hr": null,
-      "rain_daily_in": null,
+      "rain_rate_in_hr": 0.0,
+      "rain_daily_in": 0.0,
       "flood_risk": "normal",
-      "flood_risk_reason": "no data",
-      "last_updated": null
+      "flood_risk_reason": "no elevated readings",
+      "last_updated": "2026-12-21T07:06:52Z"
     },
     {
       "id": "HITHC-VALLEY-E",
       "label": "Valley East",
       "lat": 30.017007,
       "lon": -98.053447,
-      "status": "active",
+      "status": "stale",
       "soil_sensor_installed": true,
-      "soil_moisture_pct": 53.2,
+      "soil_moisture_pct": 53.0,
       "soil_channels_pct": [
         76.0,
-        31.0,
+        30.0,
         77.0,
         29.0
       ],
-      "rain_rate_in_hr": null,
-      "rain_daily_in": null,
+      "rain_rate_in_hr": 0.0,
+      "rain_daily_in": 0.0,
       "flood_risk": "normal",
       "flood_risk_reason": "no elevated readings",
-      "last_updated": "2026-12-21T05:54:48Z"
+      "last_updated": "2026-12-21T11:39:18Z"
     },
     {
       "id": "HITHC-RIDGE-S",
