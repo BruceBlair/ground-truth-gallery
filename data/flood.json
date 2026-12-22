@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:55:03Z",
+  "updated": "2026-12-22T06:55:05Z",
   "overall_flood_risk": "normal",
   "note": "Soil-moisture thresholds are illustrative placeholders, not yet calibrated against a real flood event at this property.",
   "stations": [
@@ -8,27 +8,27 @@
       "label": "North Ridge",
       "lat": 30.017359,
       "lon": -98.055174,
-      "status": "offline",
+      "status": "stale",
       "soil_sensor_installed": false,
       "soil_moisture_pct": null,
       "soil_channels_pct": null,
       "rain_rate_in_hr": 0.0,
-      "rain_daily_in": 0.01,
+      "rain_daily_in": 0.0,
       "flood_risk": "normal",
       "flood_risk_reason": "no elevated readings",
-      "last_updated": "2026-12-21T20:38:49Z"
+      "last_updated": "2026-12-22T06:00:54Z"
     },
     {
       "id": "HITHC-VALLEY-E",
       "label": "Valley East",
       "lat": 30.017007,
       "lon": -98.053447,
-      "status": "stale",
+      "status": "active",
       "soil_sensor_installed": true,
-      "soil_moisture_pct": 54.2,
+      "soil_moisture_pct": 53.8,
       "soil_channels_pct": [
-        79.0,
-        35.0,
+        78.0,
+        34.0,
         75.0,
         28.0
       ],
@@ -36,7 +36,7 @@
       "rain_daily_in": 0.0,
       "flood_risk": "normal",
       "flood_risk_reason": "no elevated readings",
-      "last_updated": "2026-12-22T05:39:13Z"
+      "last_updated": "2026-12-22T06:50:08Z"
     },
     {
       "id": "HITHC-RIDGE-S",
