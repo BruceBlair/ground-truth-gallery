@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T00:55:01Z",
+  "updated": "2026-12-22T01:55:01Z",
   "overall_flood_risk": "normal",
   "note": "Soil-moisture thresholds are illustrative placeholders, not yet calibrated against a real flood event at this property.",
   "stations": [
@@ -28,15 +28,15 @@
       "soil_moisture_pct": 56.0,
       "soil_channels_pct": [
         80.0,
-        40.0,
+        39.0,
         76.0,
-        28.0
+        29.0
       ],
       "rain_rate_in_hr": 0.0,
       "rain_daily_in": 0.0,
       "flood_risk": "normal",
       "flood_risk_reason": "no elevated readings",
-      "last_updated": "2026-12-22T00:48:08Z"
+      "last_updated": "2026-12-22T01:54:07Z"
     },
     {
       "id": "HITHC-RIDGE-S",
