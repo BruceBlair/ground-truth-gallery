@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T08:30:14Z",
+  "updated": "2026-12-23T09:30:11Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -9,7 +9,7 @@
     {
       "number": 1,
       "name": "Overnight",
-      "start": "2026-12-23T01:00:00-06:00",
+      "start": "2026-12-23T02:00:00-06:00",
       "end": "2026-12-23T06:00:00-06:00",
       "is_daytime": false,
       "temp_f": 47,
@@ -32,7 +32,7 @@
       "precip_pct": 0,
       "short": "Sunny",
       "detail": "Sunny. High near 56, with temperatures falling to around 51 in the afternoon. Northwest wind around 15 mph, with gusts as high as 30 mph.",
-      "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
+      "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
     },
     {
       "number": 3,
