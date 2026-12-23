@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T09:30:11Z",
+  "updated": "2026-12-23T10:30:14Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -9,16 +9,16 @@
     {
       "number": 1,
       "name": "Overnight",
-      "start": "2026-12-23T02:00:00-06:00",
+      "start": "2026-12-23T04:00:00-06:00",
       "end": "2026-12-23T06:00:00-06:00",
       "is_daytime": false,
       "temp_f": 47,
-      "wind_speed": "10 to 15 mph",
+      "wind_speed": "10 mph",
       "wind_dir": "NW",
-      "precip_pct": 30,
-      "short": "Chance Rain Showers",
-      "detail": "A chance of rain showers before 3am. Mostly cloudy. Low around 47, with temperatures rising to around 52 overnight. Northwest wind 10 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 30%.",
-      "icon": "https://api.weather.gov/icons/land/night/rain_showers,30?size=medium"
+      "precip_pct": 1,
+      "short": "Mostly Cloudy",
+      "detail": "Mostly cloudy. Low around 47, with temperatures rising to around 52 overnight. Northwest wind around 10 mph, with gusts as high as 30 mph.",
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
     },
     {
       "number": 2,
