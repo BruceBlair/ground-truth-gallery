@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:30:19Z",
+  "updated": "2026-12-23T18:30:04Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -9,7 +9,7 @@
     {
       "number": 1,
       "name": "Today",
-      "start": "2026-12-23T09:00:00-06:00",
+      "start": "2026-12-23T11:00:00-06:00",
       "end": "2026-12-23T18:00:00-06:00",
       "is_daytime": true,
       "temp_f": 56,
@@ -18,7 +18,7 @@
       "precip_pct": 0,
       "short": "Sunny",
       "detail": "Sunny. High near 56, with temperatures falling to around 51 in the afternoon. North northwest wind around 15 mph, with gusts as high as 30 mph.",
-      "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
+      "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
     },
     {
       "number": 2,
