@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T03:30:24Z",
+  "updated": "2026-12-23T04:30:52Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -9,16 +9,16 @@
     {
       "number": 1,
       "name": "Tonight",
-      "start": "2026-12-22T20:00:00-06:00",
+      "start": "2026-12-22T22:00:00-06:00",
       "end": "2026-12-23T06:00:00-06:00",
       "is_daytime": false,
-      "temp_f": 46,
+      "temp_f": 47,
       "wind_speed": "5 to 15 mph",
-      "wind_dir": "W",
-      "precip_pct": 35,
-      "short": "Chance Showers And Thunderstorms",
-      "detail": "A chance of showers and thunderstorms between 9pm and 3am. Partly cloudy. Low around 46, with temperatures rising to around 51 overnight. West wind 5 to 15 mph, with gusts as high as 35 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
-      "icon": "https://api.weather.gov/icons/land/night/tsra_hi,20/tsra_hi,40?size=medium"
+      "wind_dir": "NW",
+      "precip_pct": 30,
+      "short": "Areas Of Fog",
+      "detail": "Areas of fog and a chance of showers and thunderstorms before 3am. Partly cloudy. Low around 47, with temperatures rising to around 52 overnight. Northwest wind 5 to 15 mph, with gusts as high as 35 mph. Chance of precipitation is 30%.",
+      "icon": "https://api.weather.gov/icons/land/night/tsra_hi,20/tsra_hi,30?size=medium"
     },
     {
       "number": 2,
@@ -26,12 +26,12 @@
       "start": "2026-12-23T06:00:00-06:00",
       "end": "2026-12-23T18:00:00-06:00",
       "is_daytime": true,
-      "temp_f": 55,
+      "temp_f": 56,
       "wind_speed": "15 mph",
       "wind_dir": "NW",
       "precip_pct": 0,
       "short": "Sunny",
-      "detail": "Sunny, with a high near 55. Northwest wind around 15 mph, with gusts as high as 35 mph.",
+      "detail": "Sunny. High near 56, with temperatures falling to around 51 in the afternoon. Northwest wind around 15 mph, with gusts as high as 30 mph.",
       "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
     },
     {
@@ -40,12 +40,12 @@
       "start": "2026-12-23T18:00:00-06:00",
       "end": "2026-12-24T06:00:00-06:00",
       "is_daytime": false,
-      "temp_f": 27,
+      "temp_f": 25,
       "wind_speed": "0 to 15 mph",
       "wind_dir": "NNW",
       "precip_pct": 0,
       "short": "Mostly Clear",
-      "detail": "Mostly clear, with a low around 27. North northwest wind 0 to 15 mph, with gusts as high as 30 mph.",
+      "detail": "Mostly clear, with a low around 25. North northwest wind 0 to 15 mph, with gusts as high as 30 mph.",
       "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
     },
     {
