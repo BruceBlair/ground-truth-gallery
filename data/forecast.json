@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:30:11Z",
+  "updated": "2026-12-24T07:30:02Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -12,12 +12,12 @@
       "start": "2026-12-24T00:00:00-06:00",
       "end": "2026-12-24T06:00:00-06:00",
       "is_daytime": false,
-      "temp_f": 23,
+      "temp_f": 25,
       "wind_speed": "0 to 5 mph",
       "wind_dir": "NNW",
       "precip_pct": 0,
       "short": "Mostly Clear",
-      "detail": "Mostly clear, with a low around 23. North northwest wind 0 to 5 mph.",
+      "detail": "Mostly clear, with a low around 25. North northwest wind 0 to 5 mph.",
       "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
     },
     {
@@ -26,12 +26,12 @@
       "start": "2026-12-24T06:00:00-06:00",
       "end": "2026-12-24T18:00:00-06:00",
       "is_daytime": true,
-      "temp_f": 56,
-      "wind_speed": "0 to 10 mph",
+      "temp_f": 55,
+      "wind_speed": "0 to 15 mph",
       "wind_dir": "W",
       "precip_pct": 0,
       "short": "Sunny",
-      "detail": "Sunny, with a high near 56. West wind 0 to 10 mph, with gusts as high as 25 mph.",
+      "detail": "Sunny, with a high near 55. West wind 0 to 15 mph, with gusts as high as 30 mph.",
       "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
     },
     {
@@ -40,13 +40,13 @@
       "start": "2026-12-24T18:00:00-06:00",
       "end": "2026-12-25T06:00:00-06:00",
       "is_daytime": false,
-      "temp_f": 22,
+      "temp_f": 25,
       "wind_speed": "0 to 5 mph",
       "wind_dir": "W",
       "precip_pct": 0,
-      "short": "Mostly Clear",
-      "detail": "Mostly clear, with a low around 22. West wind 0 to 5 mph.",
-      "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
+      "short": "Clear",
+      "detail": "Clear, with a low around 25. West wind 0 to 5 mph.",
+      "icon": "https://api.weather.gov/icons/land/night/skc?size=medium"
     },
     {
       "number": 4,
@@ -68,12 +68,12 @@
       "start": "2026-12-25T18:00:00-06:00",
       "end": "2026-12-26T06:00:00-06:00",
       "is_daytime": false,
-      "temp_f": 39,
+      "temp_f": 40,
       "wind_speed": "5 to 10 mph",
       "wind_dir": "S",
       "precip_pct": 0,
       "short": "Mostly Clear",
-      "detail": "Mostly clear, with a low around 39. South wind 5 to 10 mph, with gusts as high as 30 mph.",
+      "detail": "Mostly clear, with a low around 40. South wind 5 to 10 mph, with gusts as high as 30 mph.",
       "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
     },
     {
@@ -84,10 +84,10 @@
       "is_daytime": true,
       "temp_f": 71,
       "wind_speed": "5 to 15 mph",
-      "wind_dir": "SW",
+      "wind_dir": "WSW",
       "precip_pct": 0,
       "short": "Sunny",
-      "detail": "Sunny, with a high near 71. Southwest wind 5 to 15 mph, with gusts as high as 30 mph.",
+      "detail": "Sunny, with a high near 71. West southwest wind 5 to 15 mph, with gusts as high as 30 mph.",
       "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
     },
     {
@@ -96,12 +96,12 @@
       "start": "2026-12-26T18:00:00-06:00",
       "end": "2026-12-27T06:00:00-06:00",
       "is_daytime": false,
-      "temp_f": 39,
+      "temp_f": 40,
       "wind_speed": "5 to 10 mph",
-      "wind_dir": "NW",
+      "wind_dir": "NNW",
       "precip_pct": 0,
       "short": "Clear",
-      "detail": "Clear, with a low around 39. Northwest wind 5 to 10 mph, with gusts as high as 25 mph.",
+      "detail": "Clear, with a low around 40. North northwest wind 5 to 10 mph, with gusts as high as 20 mph.",
       "icon": "https://api.weather.gov/icons/land/night/skc?size=medium"
     },
     {
@@ -111,11 +111,11 @@
       "end": "2026-12-27T18:00:00-06:00",
       "is_daytime": true,
       "temp_f": 64,
-      "wind_speed": "5 to 10 mph",
+      "wind_speed": "5 mph",
       "wind_dir": "NNE",
       "precip_pct": 0,
       "short": "Sunny",
-      "detail": "Sunny, with a high near 64. North northeast wind 5 to 10 mph, with gusts as high as 20 mph.",
+      "detail": "Sunny, with a high near 64. North northeast wind around 5 mph.",
       "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
     },
     {
@@ -127,9 +127,9 @@
       "temp_f": 31,
       "wind_speed": "0 mph",
       "wind_dir": "",
-      "precip_pct": 1,
+      "precip_pct": 0,
       "short": "Clear",
-      "detail": "Clear, with a low around 31. East southeast wind around 0 mph.",
+      "detail": "Clear, with a low around 31. East wind around 0 mph.",
       "icon": "https://api.weather.gov/icons/land/night/skc?size=medium"
     },
     {
@@ -138,12 +138,12 @@
       "start": "2026-12-28T06:00:00-06:00",
       "end": "2026-12-28T18:00:00-06:00",
       "is_daytime": true,
-      "temp_f": 64,
+      "temp_f": 65,
       "wind_speed": "0 to 5 mph",
       "wind_dir": "NW",
       "precip_pct": 1,
       "short": "Sunny",
-      "detail": "Sunny, with a high near 64.",
+      "detail": "Sunny, with a high near 65.",
       "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
     },
     {
@@ -154,11 +154,11 @@
       "is_daytime": false,
       "temp_f": 31,
       "wind_speed": "0 to 5 mph",
-      "wind_dir": "N",
-      "precip_pct": 1,
-      "short": "Mostly Clear",
-      "detail": "Mostly clear, with a low around 31.",
-      "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
+      "wind_dir": "NNW",
+      "precip_pct": 0,
+      "short": "Clear",
+      "detail": "Clear, with a low around 31.",
+      "icon": "https://api.weather.gov/icons/land/night/skc?size=medium"
     },
     {
       "number": 12,
@@ -166,12 +166,12 @@
       "start": "2026-12-29T06:00:00-06:00",
       "end": "2026-12-29T18:00:00-06:00",
       "is_daytime": true,
-      "temp_f": 59,
+      "temp_f": 61,
       "wind_speed": "0 to 5 mph",
-      "wind_dir": "ENE",
-      "precip_pct": 3,
+      "wind_dir": "NE",
+      "precip_pct": 1,
       "short": "Mostly Sunny",
-      "detail": "Mostly sunny, with a high near 59.",
+      "detail": "Mostly sunny, with a high near 61.",
       "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
     },
     {
@@ -180,12 +180,12 @@
       "start": "2026-12-29T18:00:00-06:00",
       "end": "2026-12-30T06:00:00-06:00",
       "is_daytime": false,
-      "temp_f": 34,
+      "temp_f": 35,
       "wind_speed": "0 to 5 mph",
       "wind_dir": "SE",
       "precip_pct": 8,
       "short": "Partly Cloudy",
-      "detail": "Partly cloudy, with a low around 34.",
+      "detail": "Partly cloudy, with a low around 35.",
       "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
     },
     {
@@ -194,12 +194,12 @@
       "start": "2026-12-30T06:00:00-06:00",
       "end": "2026-12-30T18:00:00-06:00",
       "is_daytime": true,
-      "temp_f": 64,
+      "temp_f": 65,
       "wind_speed": "0 to 5 mph",
-      "wind_dir": "S",
+      "wind_dir": "SE",
       "precip_pct": 4,
       "short": "Mostly Sunny",
-      "detail": "Mostly sunny, with a high near 64.",
+      "detail": "Mostly sunny, with a high near 65.",
       "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
     }
   ]
