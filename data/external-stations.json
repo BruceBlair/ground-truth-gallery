@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:40:10Z",
+  "updated": "2026-12-24T02:40:06Z",
   "networks_configured": {
     "wunderground": true,
     "ecowitt": false
@@ -14,11 +14,11 @@
       "approx_lat": 30.01,
       "approx_lon": -98.03,
       "temp_f": 42,
-      "humidity_pct": 57,
-      "wind_speed_mph": 2,
-      "wind_gust_mph": 2,
-      "pressure_in": 28.94,
-      "last_updated": "2026-12-24T01:39:37Z"
+      "humidity_pct": 58,
+      "wind_speed_mph": 4,
+      "wind_gust_mph": 7,
+      "pressure_in": 28.93,
+      "last_updated": "2026-12-24T02:39:33Z"
     },
     {
       "id": "wu-2",
@@ -27,11 +27,11 @@
       "approx_lat": 30.0,
       "approx_lon": -98.04,
       "temp_f": 42,
-      "humidity_pct": 55,
-      "wind_speed_mph": 4,
-      "wind_gust_mph": 4,
+      "humidity_pct": 52,
+      "wind_speed_mph": 8,
+      "wind_gust_mph": 9,
       "pressure_in": 29.79,
-      "last_updated": "2026-12-24T01:39:42Z"
+      "last_updated": "2026-12-24T02:39:55Z"
     },
     {
       "id": "wu-3",
@@ -39,12 +39,12 @@
       "distance_mi": 1.0,
       "approx_lat": 30.02,
       "approx_lon": -98.03,
-      "temp_f": 42,
+      "temp_f": 41,
       "humidity_pct": 58,
-      "wind_speed_mph": 3,
+      "wind_speed_mph": 4,
       "wind_gust_mph": 6,
-      "pressure_in": 30.07,
-      "last_updated": "2026-12-24T01:38:00Z"
+      "pressure_in": 30.06,
+      "last_updated": "2026-12-24T02:38:00Z"
     },
     {
       "id": "wu-4",
@@ -53,11 +53,11 @@
       "approx_lat": 30.0,
       "approx_lon": -98.05,
       "temp_f": 43,
-      "humidity_pct": 57,
+      "humidity_pct": 55,
       "wind_speed_mph": 2,
-      "wind_gust_mph": 6,
+      "wind_gust_mph": 7,
       "pressure_in": 29.84,
-      "last_updated": "2026-12-24T01:40:02Z"
+      "last_updated": "2026-12-24T02:40:03Z"
     },
     {
       "id": "wu-5",
@@ -66,11 +66,11 @@
       "approx_lat": 30.01,
       "approx_lon": -98.01,
       "temp_f": 42,
-      "humidity_pct": 57,
-      "wind_speed_mph": 0,
-      "wind_gust_mph": 6,
+      "humidity_pct": 56,
+      "wind_speed_mph": 3,
+      "wind_gust_mph": 8,
       "pressure_in": 30.0,
-      "last_updated": "2026-12-24T01:30:00Z"
+      "last_updated": "2026-12-24T02:30:00Z"
     },
     {
       "id": "wu-6",
@@ -80,10 +80,10 @@
       "approx_lon": -98.01,
       "temp_f": 42,
       "humidity_pct": 55,
-      "wind_speed_mph": 3,
-      "wind_gust_mph": 4,
-      "pressure_in": 28.9,
-      "last_updated": "2026-12-24T01:38:00Z"
+      "wind_speed_mph": 4,
+      "wind_gust_mph": 7,
+      "pressure_in": 28.89,
+      "last_updated": "2026-12-24T02:38:00Z"
     },
     {
       "id": "wu-7",
@@ -92,11 +92,11 @@
       "approx_lat": 30.02,
       "approx_lon": -98.05,
       "temp_f": 42,
-      "humidity_pct": 54,
-      "wind_speed_mph": 4,
-      "wind_gust_mph": 6,
-      "pressure_in": 30.0,
-      "last_updated": "2026-12-24T01:30:00Z"
+      "humidity_pct": 53,
+      "wind_speed_mph": 6,
+      "wind_gust_mph": 10,
+      "pressure_in": 29.99,
+      "last_updated": "2026-12-24T02:30:00Z"
     },
     {
       "id": "wu-8",
@@ -105,11 +105,11 @@
       "approx_lat": 30.02,
       "approx_lon": -98.01,
       "temp_f": 42,
-      "humidity_pct": 57,
-      "wind_speed_mph": 4,
-      "wind_gust_mph": 8,
-      "pressure_in": 30.05,
-      "last_updated": "2026-12-24T01:30:00Z"
+      "humidity_pct": 56,
+      "wind_speed_mph": 7,
+      "wind_gust_mph": 15,
+      "pressure_in": 30.04,
+      "last_updated": "2026-12-24T02:30:00Z"
     },
     {
       "id": "wu-9",
@@ -118,11 +118,11 @@
       "approx_lat": 30.02,
       "approx_lon": -98.06,
       "temp_f": 42,
-      "humidity_pct": 51,
-      "wind_speed_mph": 6,
-      "wind_gust_mph": 15,
+      "humidity_pct": 50,
+      "wind_speed_mph": 18,
+      "wind_gust_mph": 24,
       "pressure_in": 30.12,
-      "last_updated": "2026-12-24T01:40:07Z"
+      "last_updated": "2026-12-24T02:40:06Z"
     },
     {
       "id": "wu-10",
@@ -130,12 +130,12 @@
       "distance_mi": 1.7,
       "approx_lat": 30.0,
       "approx_lon": -98.01,
-      "temp_f": 44,
-      "humidity_pct": 53,
-      "wind_speed_mph": 3,
-      "wind_gust_mph": 7,
+      "temp_f": 43,
+      "humidity_pct": 52,
+      "wind_speed_mph": 6,
+      "wind_gust_mph": 9,
       "pressure_in": 29.2,
-      "last_updated": "2026-12-24T01:39:00Z"
+      "last_updated": "2026-12-24T02:38:00Z"
     }
   ]
 }
