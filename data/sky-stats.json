@@ -1,9 +1,9 @@
 {
-  "days_recorded": 96,
+  "days_recorded": 97,
   "first_day": "20260924",
-  "panoramas": 155690,
-  "full_sky_frames": 64738,
-  "timelapses_built": 1032,
+  "panoramas": 156552,
+  "full_sky_frames": 65097,
+  "timelapses_built": 1035,
   "timelapses_featured": 137,
   "top": [
     {
@@ -1011,5 +1011,5 @@
       "poster": "sky-media/20261005_allday_allsky_cam1.jpg"
     }
   ],
-  "updated": "2026-12-28T12:15:03Z"
+  "updated": "2026-12-28T18:15:20Z"
 }
