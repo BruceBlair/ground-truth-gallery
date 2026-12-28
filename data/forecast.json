@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T05:30:19Z",
+  "updated": "2026-12-28T06:30:28Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -9,7 +9,7 @@
     {
       "number": 1,
       "name": "Tonight",
-      "start": "2026-12-27T22:00:00-06:00",
+      "start": "2026-12-27T23:00:00-06:00",
       "end": "2026-12-28T06:00:00-06:00",
       "is_daytime": false,
       "temp_f": 30,
@@ -17,7 +17,7 @@
       "wind_dir": "",
       "precip_pct": 0,
       "short": "Mostly Clear",
-      "detail": "Mostly clear, with a low around 30. North wind around 0 mph.",
+      "detail": "Mostly clear, with a low around 30. North northwest wind around 0 mph.",
       "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
     },
     {
