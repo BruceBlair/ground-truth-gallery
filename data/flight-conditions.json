@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T23:55:14Z",
-  "nodes_data_updated": "2026-12-27T23:50:34Z",
+  "updated": "2026-12-28T00:55:04Z",
+  "nodes_data_updated": "2026-12-28T00:50:06Z",
   "overall_status": "unknown",
   "thresholds_mph": {
     "gust_no_go": 25.0,
@@ -19,7 +19,7 @@
       "reason": "winds within limits",
       "wind_gust_mph": 0.0,
       "wind_speed_mph": 0.0,
-      "wind_dir_deg": 290.0
+      "wind_dir_deg": 333.0
     },
     {
       "id": "HITHC-VALLEY-E",
@@ -31,7 +31,7 @@
       "reason": "winds within limits",
       "wind_gust_mph": 0.0,
       "wind_speed_mph": 0.0,
-      "wind_dir_deg": 134.0
+      "wind_dir_deg": 140.0
     },
     {
       "id": "HITHC-RIDGE-S",
