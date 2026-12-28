@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T23:00:01Z",
-  "source_manifest_updated": "2026-12-27T22:57:45",
+  "updated": "2026-12-27T23:30:12Z",
+  "source_manifest_updated": "2026-12-27T23:26:45",
   "species_count": 151,
   "skipped": {
     "non_species_labels": 122216,
@@ -266,7 +266,7 @@
       "first_identified": "2026-12-13",
       "last_seen": "2026-12-27",
       "gone_quiet": false,
-      "total_detections": 594,
+      "total_detections": 602,
       "hourly_activity": [
         0,
         0,
@@ -291,7 +291,7 @@
         37,
         34,
         23,
-        0
+        8
       ],
       "population_estimate": "Abundant activity (estimate: 4+ individuals)"
     },
