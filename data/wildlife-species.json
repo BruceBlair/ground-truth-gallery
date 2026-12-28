@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T09:30:28Z",
-  "source_manifest_updated": "2026-12-28T07:26:05",
+  "updated": "2026-12-28T10:30:29Z",
+  "source_manifest_updated": "2026-12-28T10:05:35",
   "species_count": 151,
   "skipped": {
     "non_species_labels": 122216,
@@ -100,9 +100,9 @@
       "representative_audio_clip": null,
       "curated": false,
       "first_identified": "2026-05-10",
-      "last_seen": "2026-07-18",
-      "gone_quiet": true,
-      "total_detections": 1182,
+      "last_seen": "2026-12-28",
+      "gone_quiet": false,
+      "total_detections": 1183,
       "hourly_activity": [
         0,
         18,
@@ -113,7 +113,7 @@
         12,
         10,
         0,
-        0,
+        1,
         0,
         0,
         1,
@@ -266,7 +266,7 @@
       "first_identified": "2026-12-13",
       "last_seen": "2026-12-28",
       "gone_quiet": false,
-      "total_detections": 673,
+      "total_detections": 675,
       "hourly_activity": [
         15,
         1,
@@ -278,7 +278,7 @@
         3,
         6,
         3,
-        6,
+        8,
         9,
         13,
         54,
