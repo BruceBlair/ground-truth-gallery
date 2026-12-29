@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T12:55:06Z",
-  "nodes_data_updated": "2026-12-29T12:55:01Z",
+  "updated": "2026-12-29T13:55:01Z",
+  "nodes_data_updated": "2026-12-29T13:50:01Z",
   "overall_status": "unknown",
   "thresholds_mph": {
     "gust_no_go": 25.0,
@@ -14,7 +14,7 @@
       "label": "North Ridge",
       "lat": 30.017359,
       "lon": -98.055174,
-      "node_status": "stale",
+      "node_status": "offline",
       "status": "go",
       "reason": "winds within limits",
       "wind_gust_mph": 6.26,
@@ -26,7 +26,7 @@
       "label": "Valley East",
       "lat": 30.017007,
       "lon": -98.053447,
-      "node_status": "stale",
+      "node_status": "offline",
       "status": "go",
       "reason": "winds within limits",
       "wind_gust_mph": 1.34,
