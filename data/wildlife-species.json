@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T00:30:04Z",
-  "source_manifest_updated": "2026-12-29T00:27:57",
+  "updated": "2026-12-29T01:30:05Z",
+  "source_manifest_updated": "2026-12-29T01:19:28",
   "species_count": 152,
   "skipped": {
     "non_species_labels": 122216,
@@ -143,10 +143,10 @@
       "first_identified": "2026-12-13",
       "last_seen": "2026-12-29",
       "gone_quiet": false,
-      "total_detections": 1106,
+      "total_detections": 1118,
       "hourly_activity": [
-        25,
-        1,
+        31,
+        7,
         7,
         9,
         11,
