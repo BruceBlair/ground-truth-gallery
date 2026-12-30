@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T04:55:04Z",
+  "updated": "2026-12-30T21:00:01Z",
   "overall_flood_risk": "normal",
   "note": "Soil-moisture thresholds are illustrative placeholders, not yet calibrated against a real flood event at this property.",
   "stations": [
@@ -32,8 +32,8 @@
         73.0,
         26.0
       ],
-      "rain_rate_in_hr": 0.0,
-      "rain_daily_in": 0.0,
+      "rain_rate_in_hr": null,
+      "rain_daily_in": null,
       "flood_risk": "normal",
       "flood_risk_reason": "no elevated readings",
       "last_updated": "2026-12-29T12:27:09Z"

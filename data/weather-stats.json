@@ -26,7 +26,7 @@
     }
   },
   "online_since": "2026-06-05",
-  "days_online": 207,
+  "days_online": 208,
   "readings": 4869875,
   "rain_avg_in": 10.88,
   "record_high": {
@@ -46,5 +46,5 @@
     "valley_warmer_nights": 5,
     "median_diff_f": -0.1
   },
-  "updated": "2026-12-30T00:15:06Z"
+  "updated": "2026-12-30T18:15:01Z"
 }
