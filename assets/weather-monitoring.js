@@ -1,7 +1,68 @@
 const NODES_INTERVAL_SEC = 5 * 60;
 const FORECAST_INTERVAL_SEC = 30 * 60;
 
-function buildStationCard(node) {
+// How old a reading may get before its color changes (seconds, oldest first).
+const AGE_STAGES = [
+  [6 * 3600, "blank"],
+  [3 * 3600, "critical"],
+  [3600, "late"],
+  [30 * 60, "aging"],
+];
+// The site is deployed hourly, so nodes.json is itself up to ~1 h old when all is well.
+// Up to this lag, readings are judged by their age at publish time; past it, publishing
+// has failed and they are judged by the clock.
+const PUBLISH_LAG_OK_SEC = 75 * 60;
+
+function readingStage(timeIso, publishedIso, nowMs = Date.now()) {
+  if (!timeIso) return "none";
+  const published = new Date(publishedIso).getTime();
+  const lagOk = (nowMs - published) / 1000 <= PUBLISH_LAG_OK_SEC;
+  const age = ((lagOk ? published : nowMs) - new Date(timeIso).getTime()) / 1000;
+  const hit = AGE_STAGES.find(([limit]) => age > limit);
+  return hit ? hit[1] : "fresh";
+}
+
+function elapsed(timeIso, nowMs = Date.now()) {
+  const m = Math.max(0, Math.floor((nowMs - new Date(timeIso).getTime()) / 60000));
+  if (m < 60) return `${m} min ago`;
+  if (m < 1440) return `${Math.floor(m / 60)} h ${m % 60} min ago`;
+  return `${Math.floor(m / 1440)} d ${Math.floor((m % 1440) / 60)} h ago`;
+}
+
+function outdoorTime(node) {
+  const k = node.last_known || {};
+  const r = k.temp_f || k.wind_speed_mph || k.humidity_pct;
+  return r ? r.time : null;
+}
+
+function stationStatus(node, publishedIso) {
+  const stage = readingStage(outdoorTime(node), publishedIso);
+  return stage === "fresh" ? "active" : stage === "aging" ? "stale" : "offline";
+}
+
+function readingCell(reading, decimals, unit, publishedIso) {
+  const dd = document.createElement("dd");
+  if (!reading) { dd.textContent = "—"; return dd; }
+  const stage = readingStage(reading.time, publishedIso);
+  const text = fmt(reading.value, decimals, unit);
+  const val = document.createElement("span");
+  val.className = `reading age-${stage}`;
+  val.tabIndex = 0; // keyboard focus, and tap on touch screens
+  const shown = document.createElement("span");
+  shown.className = "reading-value";
+  shown.textContent = stage === "blank" ? "—" : text;
+  const tip = document.createElement("span");
+  tip.className = "reading-tip";
+  tip.setAttribute("role", "tooltip");
+  const when = new Date(reading.time).toLocaleString("en-US",
+    { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+  tip.textContent = `Last reading: ${text}, ${elapsed(reading.time)} (${when})`;
+  val.append(shown, tip);
+  dd.appendChild(val);
+  return dd;
+}
+
+function buildStationCard(node, publishedIso) {
   const card = document.createElement("div");
   card.className = "station-card";
 
@@ -9,46 +70,45 @@ function buildStationCard(node) {
   const nameSpan = document.createElement("span");
   nameSpan.textContent = node.label;
   const badge = document.createElement("span");
-  badge.className = `status-badge status-${node.status}`;
-  badge.textContent = node.status;
+  const status = stationStatus(node, publishedIso);
+  badge.className = `status-badge status-${status}`;
+  badge.textContent = status;
   h3.append(nameSpan, badge);
   card.appendChild(h3);
 
   const updated = document.createElement("div");
   updated.className = "updated-line";
   updated.style.margin = "0 0 0.4rem";
-  updated.textContent = node.current && node.current.timestamp
-    ? `Updated ${formatAge(node.current.timestamp)}`
+  updated.textContent = outdoorTime(node)
+    ? `Outdoor sensor last heard ${elapsed(outdoorTime(node))}`
     : "No readings yet";
   card.appendChild(updated);
 
   const dl = document.createElement("dl");
   dl.className = "reading-grid";
-  const c = node.current || {};
+  const k = node.last_known || {};
   const rows = [
-    ["Temp", fmt(c.temp_f, 1, "°F")],
-    ["Humidity", fmt(c.humidity_pct, 0, "%")],
-    ["Pressure", fmt(c.pressure_msl_inhg, 2, " inHg")],
-    ["Wind", fmt(c.wind_speed_mph, 1, " mph")],
-    ["Gust", fmt(c.wind_gust_mph, 1, " mph")],
-    ["Wind dir", fmt(c.wind_dir_deg, 0, "°")],
-    ["Rain rate", fmt(c.rain_rate_in_hr, 2, " in/hr")],
-    ["Rain today", fmt(c.rain_daily_in, 2, " in")],
-    ["Battery", fmt(c.battery_pct, 0, "%")],
+    ["Temp", k.temp_f, 1, "°F"],
+    ["Humidity", k.humidity_pct, 0, "%"],
+    ["Pressure", k.pressure_msl_inhg, 2, " inHg"],
+    ["Wind", k.wind_speed_mph, 1, " mph"],
+    ["Gust", k.wind_gust_mph, 1, " mph"],
+    ["Wind dir", k.wind_dir_deg, 0, "°"],
+    ["Rain rate", k.rain_rate_in_hr, 2, " in/hr"],
+    ["Rain today", k.rain_daily_in, 2, " in"],
+    ["Battery", k.battery_pct, 0, "%"],
   ];
-  rows.forEach(([label, value]) => {
+  rows.forEach(([label, reading, decimals, unit]) => {
     const dt = document.createElement("dt");
     dt.textContent = label;
-    const dd = document.createElement("dd");
-    dd.textContent = value;
-    dl.append(dt, dd);
+    dl.append(dt, readingCell(reading, decimals, unit, publishedIso));
   });
   card.appendChild(dl);
 
-  if (node.current && (c.temp_f === null || c.wind_speed_mph === null)) {
+  if (status === "offline") {
     const note = document.createElement("p");
     note.className = "reason";
-    note.textContent = "Some fields unavailable — sensor or integration issue at this station, not necessarily calm/missing conditions.";
+    note.textContent = "Outdoor sensor not reporting. Hover over or tap a value for its last reading.";
     card.appendChild(note);
   }
 
@@ -85,7 +145,7 @@ async function refreshNodes() {
     showStaleBanner(nodes.updated, NODES_INTERVAL_SEC, "sensor readings");
     document.getElementById("nodes-updated").textContent = `Last updated: ${formatAge(nodes.updated)}`;
 
-    const merged = nodes.nodes.map((n) => ({ ...n, kind: "native" }));
+    const merged = nodes.nodes.map((n) => ({ ...n, kind: "native", status: stationStatus(n, nodes.updated) }));
 
     try {
       const ext = await fetchJSON("/data/external-stations.json");
@@ -116,7 +176,7 @@ async function refreshNodes() {
 
     const grid = document.getElementById("station-grid");
     grid.textContent = "";
-    nodes.nodes.forEach((n) => grid.appendChild(buildStationCard(n)));
+    nodes.nodes.forEach((n) => grid.appendChild(buildStationCard(n, nodes.updated)));
   } catch (e) {
     document.getElementById("station-grid").textContent = "Live station data is currently unavailable.";
     console.error(e);

@@ -472,6 +472,56 @@ footer.site-footer a {
   font-weight: 600;
 }
 
+.reading {
+  position: relative;
+  display: inline-block;
+  cursor: help;
+}
+
+.reading-value {
+  display: inline-block;
+  padding: 0 0.35rem;
+  margin-left: -0.35rem;
+  border-radius: 4px;
+}
+
+.map-caption .reading-value { margin-left: 0; }
+
+.age-aging .reading-value, .age-key-aging { background: #ffd84d; color: var(--hithc-ink); }
+
+.age-late .reading-value, .age-key-late,
+.age-critical .reading-value, .age-key-critical { background: #b3261e; color: #fff; }
+
+.age-critical .reading-value, .age-key-critical { animation: reading-blink 1.2s steps(1) infinite; }
+
+@keyframes reading-blink {
+  50% { background: #fbe3e1; color: #b3261e; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .age-critical .reading-value, .age-key-critical { animation: none; outline: 2px solid #b3261e; outline-offset: 1px; }
+}
+
+.reading-tip {
+  display: none;
+  position: absolute;
+  left: -4rem;
+  bottom: calc(100% + 6px);
+  z-index: 10;
+  width: max-content;
+  max-width: 200px;
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  background: var(--hithc-ink);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.reading:hover .reading-tip,
+.reading:focus .reading-tip { display: block; }
+
 .station-card .reason {
   font-size: 0.8rem;
   color: #7a7061;

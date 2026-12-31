@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T07:55:06Z",
+  "updated": "2026-12-31T08:55:03Z",
   "nodes": [
     {
       "id": "HITHC-RIDGE-N",
@@ -13,16 +13,54 @@
       "status": "offline",
       "current": {
         "timestamp": "2026-12-29T12:29:47Z",
-        "temp_f": 41.0,
-        "humidity_pct": 61.0,
-        "pressure_msl_inhg": 30.35,
-        "wind_speed_mph": 4.92,
-        "wind_dir_deg": 353.0,
-        "wind_gust_mph": 6.26,
+        "temp_f": null,
+        "humidity_pct": null,
+        "pressure_msl_inhg": null,
+        "wind_speed_mph": null,
+        "wind_dir_deg": null,
+        "wind_gust_mph": null,
         "rain_rate_in_hr": null,
         "rain_daily_in": null,
-        "battery_pct": 68.0,
+        "battery_pct": null,
         "rssi_dbm": null
+      },
+      "last_known": {
+        "temp_f": {
+          "value": 41.0,
+          "time": "2026-12-29T12:29:47Z"
+        },
+        "humidity_pct": {
+          "value": 61.0,
+          "time": "2026-12-29T12:29:47Z"
+        },
+        "pressure_msl_inhg": {
+          "value": 30.35,
+          "time": "2026-12-29T12:28:54Z"
+        },
+        "wind_speed_mph": {
+          "value": 4.92,
+          "time": "2026-12-29T12:29:47Z"
+        },
+        "wind_dir_deg": {
+          "value": 353.0,
+          "time": "2026-12-29T12:29:47Z"
+        },
+        "wind_gust_mph": {
+          "value": 6.26,
+          "time": "2026-12-29T12:29:47Z"
+        },
+        "rain_rate_in_hr": {
+          "value": 0.0,
+          "time": "2026-12-29T12:29:47Z"
+        },
+        "rain_daily_in": {
+          "value": 0.0,
+          "time": "2026-12-29T12:29:47Z"
+        },
+        "battery_pct": {
+          "value": 68.0,
+          "time": "2026-12-29T12:29:47Z"
+        }
       }
     },
     {
@@ -33,19 +71,57 @@
       "elevation_ft": 1000,
       "has_camera": false,
       "camera_count": 0,
-      "status": "active",
+      "status": "offline",
       "current": {
-        "timestamp": "2026-12-31T07:54:09Z",
-        "temp_f": 36.68,
-        "humidity_pct": 74.0,
-        "pressure_msl_inhg": 29.99,
-        "wind_speed_mph": 0.0,
-        "wind_dir_deg": 141.0,
-        "wind_gust_mph": 1.34,
+        "timestamp": "2026-12-31T08:54:09Z",
+        "temp_f": null,
+        "humidity_pct": null,
+        "pressure_msl_inhg": 29.97,
+        "wind_speed_mph": null,
+        "wind_dir_deg": null,
+        "wind_gust_mph": null,
         "rain_rate_in_hr": null,
         "rain_daily_in": null,
-        "battery_pct": 68.0,
+        "battery_pct": null,
         "rssi_dbm": null
+      },
+      "last_known": {
+        "temp_f": {
+          "value": 36.68,
+          "time": "2026-12-29T12:30:09Z"
+        },
+        "humidity_pct": {
+          "value": 74.0,
+          "time": "2026-12-29T12:30:09Z"
+        },
+        "pressure_msl_inhg": {
+          "value": 29.97,
+          "time": "2026-12-31T08:54:09Z"
+        },
+        "wind_speed_mph": {
+          "value": 0.0,
+          "time": "2026-12-29T12:30:09Z"
+        },
+        "wind_dir_deg": {
+          "value": 141.0,
+          "time": "2026-12-29T12:30:09Z"
+        },
+        "wind_gust_mph": {
+          "value": 1.34,
+          "time": "2026-12-29T12:30:09Z"
+        },
+        "rain_rate_in_hr": {
+          "value": 0.0,
+          "time": "2026-12-29T12:30:09Z"
+        },
+        "rain_daily_in": {
+          "value": 0.0,
+          "time": "2026-12-29T12:30:09Z"
+        },
+        "battery_pct": {
+          "value": 68.0,
+          "time": "2026-12-29T12:30:09Z"
+        }
       }
     },
     {
@@ -58,7 +134,7 @@
       "camera_count": 0,
       "status": "offline",
       "current": {
-        "timestamp": null,
+        "timestamp": "2026-10-30T19:06:16Z",
         "temp_f": null,
         "humidity_pct": null,
         "pressure_msl_inhg": null,
@@ -69,6 +145,44 @@
         "rain_daily_in": null,
         "battery_pct": null,
         "rssi_dbm": null
+      },
+      "last_known": {
+        "temp_f": {
+          "value": 64.94,
+          "time": "2026-10-30T19:06:16Z"
+        },
+        "humidity_pct": {
+          "value": 99.0,
+          "time": "2026-10-30T19:06:16Z"
+        },
+        "pressure_msl_inhg": {
+          "value": 29.94,
+          "time": "2026-10-30T19:04:16Z"
+        },
+        "wind_speed_mph": {
+          "value": 2.24,
+          "time": "2026-10-30T19:06:16Z"
+        },
+        "wind_dir_deg": {
+          "value": 271.0,
+          "time": "2026-10-30T19:06:16Z"
+        },
+        "wind_gust_mph": {
+          "value": 8.95,
+          "time": "2026-10-30T19:06:16Z"
+        },
+        "rain_rate_in_hr": {
+          "value": 0.07,
+          "time": "2026-10-30T19:06:16Z"
+        },
+        "rain_daily_in": {
+          "value": 0.29,
+          "time": "2026-10-30T19:06:16Z"
+        },
+        "battery_pct": {
+          "value": 92.0,
+          "time": "2026-10-30T19:06:16Z"
+        }
       }
     }
   ],
