@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T18:55:01Z",
-  "nodes_data_updated": "2026-12-31T18:50:06Z",
+  "updated": "2026-12-31T19:55:07Z",
+  "nodes_data_updated": "2026-12-31T19:55:04Z",
   "overall_status": "unknown",
   "thresholds_mph": {
     "gust_no_go": 25.0,
@@ -26,7 +26,7 @@
       "label": "Valley East",
       "lat": 30.017007,
       "lon": -98.053447,
-      "node_status": "active",
+      "node_status": "offline",
       "status": "go",
       "reason": "winds within limits",
       "wind_gust_mph": 2.01,
