@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T22:30:16Z",
-  "source_manifest_updated": "2026-12-30T22:30:08",
+  "updated": "2026-12-30T23:30:09Z",
+  "source_manifest_updated": "2026-12-30T23:29:18",
   "species_count": 152,
   "skipped": {
     "non_species_labels": 122216,
@@ -20,7 +20,7 @@
       "first_identified": "2026-05-10",
       "last_seen": "2026-12-30",
       "gone_quiet": false,
-      "total_detections": 6704,
+      "total_detections": 6705,
       "hourly_activity": [
         669,
         672,
@@ -45,7 +45,7 @@
         340,
         475,
         234,
-        484
+        485
       ],
       "population_estimate": "Abundant activity (estimate: 4+ individuals)"
     },
@@ -102,7 +102,7 @@
       "first_identified": "2026-12-13",
       "last_seen": "2026-12-30",
       "gone_quiet": false,
-      "total_detections": 1691,
+      "total_detections": 1715,
       "hourly_activity": [
         39,
         9,
@@ -126,8 +126,8 @@
         143,
         145,
         127,
-        97,
-        85
+        111,
+        95
       ],
       "population_estimate": "Abundant activity (estimate: 4+ individuals)"
     },
