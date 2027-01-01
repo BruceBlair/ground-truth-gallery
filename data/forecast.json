@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T16:30:02Z",
+  "updated": "2027-01-01T17:30:22Z",
   "source": "NWS",
   "node_id": "HITHC-RIDGE-N",
   "office": "EWX",
@@ -9,16 +9,16 @@
     {
       "number": 1,
       "name": "New Year's Day",
-      "start": "2027-01-01T06:00:00-06:00",
+      "start": "2027-01-01T11:00:00-06:00",
       "end": "2027-01-01T18:00:00-06:00",
       "is_daytime": true,
       "temp_f": 76,
       "wind_speed": "5 to 10 mph",
       "wind_dir": "S",
       "precip_pct": 0,
-      "short": "Patchy Fog then Partly Sunny",
-      "detail": "Patchy fog before 11am. Partly sunny, with a high near 76. South wind 5 to 10 mph, with gusts as high as 25 mph.",
-      "icon": "https://api.weather.gov/icons/land/day/fog/bkn?size=medium"
+      "short": "Mostly Sunny",
+      "detail": "Mostly sunny, with a high near 76. South wind 5 to 10 mph, with gusts as high as 25 mph.",
+      "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
     },
     {
       "number": 2,
