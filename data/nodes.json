@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:55:07Z",
+  "updated": "2027-01-01T19:55:04Z",
   "nodes": [
     {
       "id": "HITHC-RIDGE-N",
@@ -71,56 +71,56 @@
       "elevation_ft": 1000,
       "has_camera": false,
       "camera_count": 0,
-      "status": "offline",
+      "status": "active",
       "current": {
-        "timestamp": "2027-01-01T18:54:08Z",
-        "temp_f": 64.4,
-        "humidity_pct": 94.0,
-        "pressure_msl_inhg": 29.95,
-        "wind_speed_mph": 1.12,
-        "wind_dir_deg": 54.0,
-        "wind_gust_mph": 1.79,
+        "timestamp": "2027-01-01T19:54:11Z",
+        "temp_f": 76.1,
+        "humidity_pct": 65.0,
+        "pressure_msl_inhg": 29.85,
+        "wind_speed_mph": 2.24,
+        "wind_dir_deg": 123.0,
+        "wind_gust_mph": 4.03,
         "rain_rate_in_hr": 0.0,
         "rain_daily_in": 0.0,
-        "battery_pct": 60.0,
+        "battery_pct": 100.0,
         "rssi_dbm": null
       },
       "last_known": {
         "temp_f": {
-          "value": 64.4,
-          "time": "2027-01-01T16:29:09Z"
+          "value": 76.1,
+          "time": "2027-01-01T19:54:11Z"
         },
         "humidity_pct": {
-          "value": 94.0,
-          "time": "2027-01-01T16:29:09Z"
+          "value": 65.0,
+          "time": "2027-01-01T19:54:11Z"
         },
         "pressure_msl_inhg": {
-          "value": 29.95,
-          "time": "2027-01-01T18:54:08Z"
+          "value": 29.85,
+          "time": "2027-01-01T19:50:09Z"
         },
         "wind_speed_mph": {
-          "value": 1.12,
-          "time": "2027-01-01T16:29:09Z"
+          "value": 2.24,
+          "time": "2027-01-01T19:54:11Z"
         },
         "wind_dir_deg": {
-          "value": 54.0,
-          "time": "2027-01-01T16:29:09Z"
+          "value": 123.0,
+          "time": "2027-01-01T19:54:11Z"
         },
         "wind_gust_mph": {
-          "value": 1.79,
-          "time": "2027-01-01T16:29:09Z"
+          "value": 4.03,
+          "time": "2027-01-01T19:54:11Z"
         },
         "rain_rate_in_hr": {
           "value": 0.0,
-          "time": "2027-01-01T16:29:09Z"
+          "time": "2027-01-01T19:54:11Z"
         },
         "rain_daily_in": {
           "value": 0.0,
-          "time": "2027-01-01T16:29:09Z"
+          "time": "2027-01-01T19:54:11Z"
         },
         "battery_pct": {
-          "value": 60.0,
-          "time": "2027-01-01T16:29:09Z"
+          "value": 100.0,
+          "time": "2027-01-01T19:54:11Z"
         }
       }
     },

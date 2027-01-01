@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T18:55:01Z",
-  "nodes_data_updated": "2027-01-01T18:50:01Z",
+  "updated": "2027-01-01T20:00:01Z",
+  "nodes_data_updated": "2027-01-01T19:55:04Z",
   "overall_status": "unknown",
   "thresholds_mph": {
     "gust_no_go": 25.0,
@@ -26,12 +26,12 @@
       "label": "Valley East",
       "lat": 30.017007,
       "lon": -98.053447,
-      "node_status": "offline",
+      "node_status": "active",
       "status": "go",
       "reason": "winds within limits",
-      "wind_gust_mph": 1.79,
-      "wind_speed_mph": 1.12,
-      "wind_dir_deg": 54.0
+      "wind_gust_mph": 4.03,
+      "wind_speed_mph": 2.24,
+      "wind_dir_deg": 123.0
     },
     {
       "id": "HITHC-RIDGE-S",
