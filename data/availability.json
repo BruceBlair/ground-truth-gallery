@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T06:05:08Z",
+  "updated": "2027-01-02T06:05:09Z",
   "coverage_phases": [
     {
       "start": "2026-03-10",
@@ -1680,7 +1680,7 @@
     "2026-10-03": {
       "photos": false,
       "weather": true,
-      "video_continuous": true,
+      "video_continuous": false,
       "video_events": true,
       "video_founding": false,
       "timelapse": true
@@ -2395,9 +2395,17 @@
       "video_continuous": true,
       "video_events": true,
       "video_founding": false,
-      "timelapse": false
+      "timelapse": true
     },
     "2027-01-01": {
+      "photos": false,
+      "weather": true,
+      "video_continuous": true,
+      "video_events": false,
+      "video_founding": false,
+      "timelapse": false
+    },
+    "2027-01-02": {
       "photos": false,
       "weather": true,
       "video_continuous": true,
