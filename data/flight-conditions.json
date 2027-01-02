@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-02T10:55:05Z",
-  "nodes_data_updated": "2027-01-02T10:50:01Z",
+  "updated": "2027-01-02T11:55:05Z",
+  "nodes_data_updated": "2027-01-02T11:55:01Z",
   "overall_status": "unknown",
   "thresholds_mph": {
     "gust_no_go": 25.0,
@@ -29,9 +29,9 @@
       "node_status": "active",
       "status": "go",
       "reason": "winds within limits",
-      "wind_gust_mph": 2.24,
-      "wind_speed_mph": 1.12,
-      "wind_dir_deg": 237.0
+      "wind_gust_mph": 3.8,
+      "wind_speed_mph": 3.13,
+      "wind_dir_deg": 349.0
     },
     {
       "id": "HITHC-RIDGE-S",
